@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.30.2",
+  "version": "3.31.0",
   "fecha": "2026-11-28",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.30.2/SoftPnP_Setup_v3.30.2.exe",
-  "sha256": "649adb7bda8394c1587779e29061b4000e1f29db7dd39b22e5edb7873583857f",
-  "tamano": 66418637,
-  "notas": "Una imagen elegida y cancelada se subía a otro artículo",
-  "firma": "D8I/6Ow4Ca9I308oX2DhIzRF1HGFxRRF4UUKWUIA+RJMJM/ANr6qVGDrQe7+LdXlrQAyB6zSBZlMeEj/JcuRDw=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.31.0/SoftPnP_Setup_v3.31.0.exe",
+  "sha256": "da86a303649d96708766f57ba2a1e12e7453ab877df2f40307af856d12af180d",
+  "tamano": 66446251,
+  "notas": "Mandar por WhatsApp desde las otras PCs, y elegir qué ventas mandar",
+  "firma": "Pv1oDPiTmYwfKH++cGgxg5ZCqk4rPDoZA80tlxxggjaO0QrXtFuqlCQkC8ticNf3bQZ/jn793rQfZUK3B0RwDA=="
 }
