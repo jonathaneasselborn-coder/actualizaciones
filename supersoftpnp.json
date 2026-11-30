@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.36.2",
-  "fecha": "2026-11-28",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.36.2/SuperSoftPnP_Setup_v3.36.2.exe",
-  "sha256": "9440721f3711c11046bd3a5684fcb2e237b2b39753f7380c904b8a0d8e3e7b5a",
-  "tamano": 81216909,
-  "notas": "Una imagen elegida y cancelada se subía a otro artículo",
-  "firma": "fW0rixF0hczSPTSWVVDs7z58jOPlZ2dV4N4AEfLBvdaQLz2uJQ2KpcbMzU1mFWrDmDXuclfknuzmBkuMAvY2DA=="
+  "version": "3.37.0",
+  "fecha": "2026-11-30",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.37.0/SuperSoftPnP_Setup_v3.37.0.exe",
+  "sha256": "99c43579b031071974b3ea58ef0535a997fea2416f620d230614935eb7f8d225",
+  "tamano": 81234015,
+  "notas": "Mandar por WhatsApp desde las otras PCs, y pegar el PDF con Ctrl+V",
+  "firma": "l3hppIDMYSjQ35VWUXMEFJKV5BV2zbJv/s3guMicS3y5O6zgeUKMY5/nYGPV6WWrv4WFeAksq+JT6+09yr/6BQ=="
 }
