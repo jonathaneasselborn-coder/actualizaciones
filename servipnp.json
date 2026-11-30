@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.55.1",
-  "fecha": "2026-11-28",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.55.1/ServiPnP_Setup_v1.55.1.exe",
-  "sha256": "a65a90154b985d1a888cd670dd17f3bc0df4f043a440a9730e77d7f8b2856784",
-  "tamano": 38569594,
-  "notas": "Artículos: con «Mostrar imágenes» encendido se perdía el proveedor al guardar, y una imagen cancelada pasaba al próximo artículo",
-  "firma": "z5ORFqTLhB8w0HNWfFFz8dKPtbWMJe7yc4+rcvt6VQknD5hbKigtnrw3Mh/JZhDfyydqfStl1pxd0ALcCunXBg=="
+  "version": "1.55.2",
+  "fecha": "2026-11-30",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.55.2/ServiPnP_Setup_v1.55.2.exe",
+  "sha256": "6b8205a8d5971a3907f63864ec3581672aea367aaadf357266fcd35be86c508d",
+  "tamano": 38574556,
+  "notas": "Al actualizar se borran los instaladores de versiones anteriores",
+  "firma": "VRPkYNWG51Gro+C1ZOIj5feQGmolPmPbzNijKnSx6jcIWI7uAhPOsA8r71ok+Ych/B20jKgJj4wmnhrCl1+wAg=="
 }
