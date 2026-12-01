@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.31.0",
-  "fecha": "2026-11-28",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.31.0/SoftPnP_Setup_v3.31.0.exe",
-  "sha256": "da86a303649d96708766f57ba2a1e12e7453ab877df2f40307af856d12af180d",
-  "tamano": 66446251,
-  "notas": "Mandar por WhatsApp desde las otras PCs, y elegir qué ventas mandar",
-  "firma": "Pv1oDPiTmYwfKH++cGgxg5ZCqk4rPDoZA80tlxxggjaO0QrXtFuqlCQkC8ticNf3bQZ/jn793rQfZUK3B0RwDA=="
+  "version": "3.32.0",
+  "fecha": "2026-12-01",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.32.0/SoftPnP_Setup_v3.32.0.exe",
+  "sha256": "598622bd057cb77cc2e951f6f0a2459154c4f25ec4441617ad2f46c20085a0d1",
+  "tamano": 66442281,
+  "notas": "El informe de ventas sale con los totales sumados",
+  "firma": "vjILW6l/aOKpY9RthlI08T+/a+KK2nIo6lgvR4JvtCMmVtifZOGvP1BvuDenDwXN1SnFCBWes+9daNP8YjW/Bw=="
 }
