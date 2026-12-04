@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.55.2",
-  "fecha": "2026-11-30",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.55.2/ServiPnP_Setup_v1.55.2.exe",
-  "sha256": "6b8205a8d5971a3907f63864ec3581672aea367aaadf357266fcd35be86c508d",
-  "tamano": 38574556,
-  "notas": "Al actualizar se borran los instaladores de versiones anteriores",
-  "firma": "VRPkYNWG51Gro+C1ZOIj5feQGmolPmPbzNijKnSx6jcIWI7uAhPOsA8r71ok+Ych/B20jKgJj4wmnhrCl1+wAg=="
+  "version": "1.56.0",
+  "fecha": "2026-12-04",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.56.0/ServiPnP_Setup_v1.56.0.exe",
+  "sha256": "6a89b370302a9ed338c31b62c6c17cc136e3d3541344dc3dd218556eedf6a674",
+  "tamano": 38576457,
+  "notas": "ServiPnP reconoce a TallerPnP: licencias, instalaciones y recuperar la clave",
+  "firma": "GnzaUjhodmTC4B7dUQ+CAm0i99uh+qeqd3JymVJ07RNoF4jC/KI+WZ3cIoWcv5yZwR9KMg1zHQnFlekifgtFBA=="
 }
