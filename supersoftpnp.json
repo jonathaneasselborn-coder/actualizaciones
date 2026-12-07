@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.37.0",
-  "fecha": "2026-11-30",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.37.0/SuperSoftPnP_Setup_v3.37.0.exe",
-  "sha256": "99c43579b031071974b3ea58ef0535a997fea2416f620d230614935eb7f8d225",
-  "tamano": 81234015,
-  "notas": "Mandar por WhatsApp desde las otras PCs, y pegar el PDF con Ctrl+V",
-  "firma": "l3hppIDMYSjQ35VWUXMEFJKV5BV2zbJv/s3guMicS3y5O6zgeUKMY5/nYGPV6WWrv4WFeAksq+JT6+09yr/6BQ=="
+  "version": "3.38.0",
+  "fecha": "2026-12-07",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.38.0/SuperSoftPnP_Setup_v3.38.0.exe",
+  "sha256": "3fafd41f8541713093a8b11697aa7ffc535dc7a228cba8d29d9e8828961c9b27",
+  "tamano": 81242655,
+  "notas": "El modo oscuro y lo elegido en las pantallas quedan guardados en cada PC",
+  "firma": "9HFoFwkzHCuh5Qfhwj/UTujI6Qcifnt9W2PtEM4sAzIhuK1FdE+clNNBG2zzcE17LqWlcGwpB+QNtnMUGXVRAw=="
 }
