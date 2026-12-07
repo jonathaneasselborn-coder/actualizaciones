@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.56.0",
-  "fecha": "2026-12-04",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.56.0/ServiPnP_Setup_v1.56.0.exe",
-  "sha256": "6a89b370302a9ed338c31b62c6c17cc136e3d3541344dc3dd218556eedf6a674",
-  "tamano": 38576457,
-  "notas": "ServiPnP reconoce a TallerPnP: licencias, instalaciones y recuperar la clave",
-  "firma": "GnzaUjhodmTC4B7dUQ+CAm0i99uh+qeqd3JymVJ07RNoF4jC/KI+WZ3cIoWcv5yZwR9KMg1zHQnFlekifgtFBA=="
+  "version": "1.57.0",
+  "fecha": "2026-12-07",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.57.0/ServiPnP_Setup_v1.57.0.exe",
+  "sha256": "58ed5ae122bb1155fe11fd4ace2b2b9713de51a8e198bda7c4d6f671a8be30ac",
+  "tamano": 38582838,
+  "notas": "Clientes «Por vencer»: avisar abono y cuotas juntos antes de que venzan, y la ventana recuerda lo elegido en cada PC",
+  "firma": "i6Z/whp8+wk1wCi2p27exe5ePY7pqbczobSFSMj+LWCxuWN2FKGGHDvh+cblF0wWzvq3Da71phbRJvrMi7ZyAQ=="
 }
