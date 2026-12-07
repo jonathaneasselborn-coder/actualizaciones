@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.0.0",
-  "fecha": "2026-12-04",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.0.0/TallerPnP_Setup_v1.0.0.exe",
-  "sha256": "0c23e02acf0cd36586440eb36fd8ffca585df71029672cb66a783141852a181e",
-  "tamano": 38314114,
-  "notas": "Primera versión de TallerPnP",
-  "firma": "21oFKVAv3+W8k+Py+04hyTQftPMmwKSBgbQy+jgt4yFCHT3iYLstVONk8Hs44QklDiVmFZQS9FRpZF4XqiMfBQ=="
+  "version": "1.1.0",
+  "fecha": "2026-12-07",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.1.0/TallerPnP_Setup_v1.1.0.exe",
+  "sha256": "578ffb339b5424f17fee60dae3c0e4c130bb9a078f4d8ccc68be7371682a15ef",
+  "tamano": 38320568,
+  "notas": "Clientes «Por vencer»: avisar las cuotas antes de que venzan, y la ventana recuerda lo elegido en cada PC",
+  "firma": "FAv6RrMykmZCD1mahSB4RuqqoMXE+OOGHMa2/zaKSvhFqRNakjBZ+1v6eIBtOrEvAar2t3kUY/8/BybZQj2QDw=="
 }
