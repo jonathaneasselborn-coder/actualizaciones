@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.32.0",
-  "fecha": "2026-12-01",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.32.0/SoftPnP_Setup_v3.32.0.exe",
-  "sha256": "598622bd057cb77cc2e951f6f0a2459154c4f25ec4441617ad2f46c20085a0d1",
-  "tamano": 66442281,
-  "notas": "El informe de ventas sale con los totales sumados",
-  "firma": "vjILW6l/aOKpY9RthlI08T+/a+KK2nIo6lgvR4JvtCMmVtifZOGvP1BvuDenDwXN1SnFCBWes+9daNP8YjW/Bw=="
+  "version": "3.33.0",
+  "fecha": "2026-12-07",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.33.0/SoftPnP_Setup_v3.33.0.exe",
+  "sha256": "a4502c3d5c9f0475f0c0a03c9f106b11bb299faafb62177ca1f38624f3bd45f1",
+  "tamano": 66448778,
+  "notas": "El modo oscuro y lo elegido en las pantallas quedan guardados en cada PC",
+  "firma": "TOEAp8NgPCWTrOCP0oDz/MtrgSsKWoLM9PtrzEjzslscEEPYR24F/vZvmvluZSjumkwd3GCfpH4mfrbcnZE5Cw=="
 }
