@@ -1,10 +1,10 @@
 {
   "canal": "rotisoft",
-  "version": "3.44.0",
-  "fecha": "2026-11-30",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.44.0/RotiSoft_Setup_v3.44.0.exe",
-  "sha256": "e62ea29e024d7ffaedaf7266ad3e0b31383261c85c6c0ec8fc36e1df2f300559",
-  "tamano": 84254052,
-  "notas": "Mandar por WhatsApp desde las otras PCs, y pegar el PDF con Ctrl+V",
-  "firma": "XzW5k7x0sBt2pPCeclbfoTSV7wYbRAQcNCQS61Z82RvUM74xEWX/PzqNHGEpx6P7qiq2tR5R5OHzBZ6kzHcyCw=="
+  "version": "3.45.0",
+  "fecha": "2026-12-07",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.45.0/RotiSoft_Setup_v3.45.0.exe",
+  "sha256": "cd28dc40daa38e62a7dedbdbbb5fc8b369f2a01fbf2ebda96064edf2c13c1259",
+  "tamano": 84256988,
+  "notas": "El modo oscuro y lo elegido en las pantallas quedan guardados en cada PC",
+  "firma": "UDozA1rwcoba+fxID6jxNoHgkj4lvgA5b/JC3AuxMkcWWUfoYOs6YcPGh03kQd8XvjWik3vgaH+9dI01MYv6Dw=="
 }
