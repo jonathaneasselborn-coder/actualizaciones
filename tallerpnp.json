@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.1.0",
-  "fecha": "2026-12-07",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.1.0/TallerPnP_Setup_v1.1.0.exe",
-  "sha256": "578ffb339b5424f17fee60dae3c0e4c130bb9a078f4d8ccc68be7371682a15ef",
-  "tamano": 38320568,
-  "notas": "Clientes «Por vencer»: avisar las cuotas antes de que venzan, y la ventana recuerda lo elegido en cada PC",
-  "firma": "FAv6RrMykmZCD1mahSB4RuqqoMXE+OOGHMa2/zaKSvhFqRNakjBZ+1v6eIBtOrEvAar2t3kUY/8/BybZQj2QDw=="
+  "version": "1.2.0",
+  "fecha": "2026-12-09",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.2.0/TallerPnP_Setup_v1.2.0.exe",
+  "sha256": "6d518aacecf1b7822042a657c76d2193aa1c9d29a0ca7052fb0f121229b116c0",
+  "tamano": 38356678,
+  "notas": "Historial de ingresos: cada vez que entró plata, de qué fue, cómo se pagó y facturarlo desde ahí; y los botones de cada lista, siempre en su lugar",
+  "firma": "cB8BH4VsASLggfSJyDL2CW94lXn41UtpeKLPOqR/Lya74RRcf3oX/5kFP86witaV71dCAnL1WQ6hKw6UF6LuCw=="
 }
