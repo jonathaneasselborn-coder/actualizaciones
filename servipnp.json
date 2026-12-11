@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.58.0",
-  "fecha": "2026-12-09",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.58.0/ServiPnP_Setup_v1.58.0.exe",
-  "sha256": "e3bb55bbf251d5a954371ddfe39cd8f49663f960dce5f24971a52fede4fc2af4",
-  "tamano": 38615800,
-  "notas": "Historial de ingresos: cada vez que entró plata, de qué fue, cómo se pagó y facturarlo desde ahí; y los botones de cada lista, siempre en su lugar",
-  "firma": "ApiIr7M2ymuv1dAgnHvoeNCco5jsN401RBtLG45+swFcLsRJabFMUb258XNeLcTBQ9yL3Dz/lrumkfUWdRu4Dg=="
+  "version": "1.59.0",
+  "fecha": "2026-12-11",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.59.0/ServiPnP_Setup_v1.59.0.exe",
+  "sha256": "a3c2af9bdde2163fdf5ed96c4ffd6b979248fa9bbb75b646ccd0c5e79ef3a76d",
+  "tamano": 38638747,
+  "notas": "Unir dos fichas del mismo cliente: con DNI y sin DNI, desde el aviso, la ficha o Duplicados",
+  "firma": "RaAMYPNo+g6edSin4v49MbqphH5XJHX5i51kxfVeJUB22yMIXs09xD27PEV3vutw8NvoO+hCPQ5c1m4MQl/eCg=="
 }
