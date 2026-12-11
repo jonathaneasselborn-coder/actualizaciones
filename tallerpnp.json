@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.2.0",
-  "fecha": "2026-12-09",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.2.0/TallerPnP_Setup_v1.2.0.exe",
-  "sha256": "6d518aacecf1b7822042a657c76d2193aa1c9d29a0ca7052fb0f121229b116c0",
-  "tamano": 38356678,
-  "notas": "Historial de ingresos: cada vez que entró plata, de qué fue, cómo se pagó y facturarlo desde ahí; y los botones de cada lista, siempre en su lugar",
-  "firma": "cB8BH4VsASLggfSJyDL2CW94lXn41UtpeKLPOqR/Lya74RRcf3oX/5kFP86witaV71dCAnL1WQ6hKw6UF6LuCw=="
+  "version": "1.3.0",
+  "fecha": "2026-12-11",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.3.0/TallerPnP_Setup_v1.3.0.exe",
+  "sha256": "09db02f1405c3b9f2eebc8792de87d537b8910adf307ed2b995d97eeed7049be",
+  "tamano": 38374485,
+  "notas": "Unir dos fichas del mismo cliente: con DNI y sin DNI, desde el aviso, la ficha o Duplicados",
+  "firma": "mXBXxBwTaiAeA36YmjFnqsiWRxu2XqCCWYKngqc4JigbWK7fVfs4+aaVZvDE+eJ1paP772DO/Wi70+fEBYG4AQ=="
 }
