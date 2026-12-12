@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.38.0",
-  "fecha": "2026-12-07",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.38.0/SuperSoftPnP_Setup_v3.38.0.exe",
-  "sha256": "3fafd41f8541713093a8b11697aa7ffc535dc7a228cba8d29d9e8828961c9b27",
-  "tamano": 81242655,
-  "notas": "El modo oscuro y lo elegido en las pantallas quedan guardados en cada PC",
-  "firma": "9HFoFwkzHCuh5Qfhwj/UTujI6Qcifnt9W2PtEM4sAzIhuK1FdE+clNNBG2zzcE17LqWlcGwpB+QNtnMUGXVRAw=="
+  "version": "3.39.0",
+  "fecha": "2026-12-12",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.39.0/SuperSoftPnP_Setup_v3.39.0.exe",
+  "sha256": "117d95019a9e60db347ebe039bd38bc696473ba420868458a2e714203be38fda",
+  "tamano": 81269143,
+  "notas": "Unir dos fichas del mismo cliente sin perder nada, y los botones de cada comprobante siempre en su lugar",
+  "firma": "2zghacAwp2uJoEHCKuD2Swvsf9WjpOvagGDA8EiZIagYxb0jTna4/aW+u9iUBEU2PzCBeIHhSAv1/sndRB5CCw=="
 }
