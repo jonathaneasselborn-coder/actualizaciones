@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.33.0",
-  "fecha": "2026-12-07",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.33.0/SoftPnP_Setup_v3.33.0.exe",
-  "sha256": "a4502c3d5c9f0475f0c0a03c9f106b11bb299faafb62177ca1f38624f3bd45f1",
-  "tamano": 66448778,
-  "notas": "El modo oscuro y lo elegido en las pantallas quedan guardados en cada PC",
-  "firma": "TOEAp8NgPCWTrOCP0oDz/MtrgSsKWoLM9PtrzEjzslscEEPYR24F/vZvmvluZSjumkwd3GCfpH4mfrbcnZE5Cw=="
+  "version": "3.34.0",
+  "fecha": "2026-12-12",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.34.0/SoftPnP_Setup_v3.34.0.exe",
+  "sha256": "7aad1d9a9f434c730b3697f2c97589e4536c0fc12c11223316bb02e5ad70911f",
+  "tamano": 66482155,
+  "notas": "Unir dos fichas del mismo cliente sin perder nada, y los botones de cada comprobante siempre en su lugar",
+  "firma": "p25XiWavvutyj6MjbwS7iypFB/kw4qUxNFZqKvDTdraYEgXaC35/ZkwypNM5eRvTdySbcRuYNKXlzkjKsSL3Dw=="
 }
