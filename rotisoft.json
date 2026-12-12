@@ -1,10 +1,10 @@
 {
   "canal": "rotisoft",
-  "version": "3.45.0",
-  "fecha": "2026-12-07",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.45.0/RotiSoft_Setup_v3.45.0.exe",
-  "sha256": "cd28dc40daa38e62a7dedbdbbb5fc8b369f2a01fbf2ebda96064edf2c13c1259",
-  "tamano": 84256988,
-  "notas": "El modo oscuro y lo elegido en las pantallas quedan guardados en cada PC",
-  "firma": "UDozA1rwcoba+fxID6jxNoHgkj4lvgA5b/JC3AuxMkcWWUfoYOs6YcPGh03kQd8XvjWik3vgaH+9dI01MYv6Dw=="
+  "version": "3.46.0",
+  "fecha": "2026-12-12",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.46.0/RotiSoft_Setup_v3.46.0.exe",
+  "sha256": "67e1fa428e615e9e9e883585e63859942c0f913569f2498851bb7a2b7c32ee07",
+  "tamano": 84287992,
+  "notas": "Unir dos fichas del mismo cliente sin perder nada, y los botones de cada comprobante siempre en su lugar",
+  "firma": "eb8qD/tVG/NP+8LNfUP69ALHPDGQlBR3iOm6dnwIfWPlIfjPEeIS5kaVV6LIEKRRdIW+9ED2Ytf6BKVurhAIBA=="
 }
