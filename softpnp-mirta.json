@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.35.0",
+  "version": "3.36.0",
   "fecha": "2026-12-16",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.35.0/SoftPnP_Setup_v3.35.0.exe",
-  "sha256": "bb12cd44d7589b4d05e06aada44ff482ab61a0c05b044e012524eea1117956c6",
-  "tamano": 66499851,
-  "notas": "Etiquetas, informes y catálogo se abren en la PC desde donde se piden",
-  "firma": "+0jATdwqVyFxFE9yA65mdhpAx/f3LIexU5oFoo7AQZuy5U3Xb9BX8h/M+gQlmatwSXFoIoFJRXo+lQb2LJ5wDg=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.36.0/SoftPnP_Setup_v3.36.0.exe",
+  "sha256": "16e3d57241b6b9486c1bcaf83c5a6a5a1ecfc59ea58b2ab687d4b3cfe8396031",
+  "tamano": 66530599,
+  "notas": "La factura emitida no cambia: se reimprime como salió aunque cambien la venta, el artículo o el cliente",
+  "firma": "R0qDMvlvbMZEpPMTkA+RSLKnsn2IiwbJRsR2o/fKV4DZ/Ofq0UG1ccUd7SzkU5Tqfb/SakM6aDK9cXQviv7xAQ=="
 }
