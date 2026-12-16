@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.39.0",
-  "fecha": "2026-12-12",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.39.0/SuperSoftPnP_Setup_v3.39.0.exe",
-  "sha256": "117d95019a9e60db347ebe039bd38bc696473ba420868458a2e714203be38fda",
-  "tamano": 81269143,
-  "notas": "Unir dos fichas del mismo cliente sin perder nada, y los botones de cada comprobante siempre en su lugar",
-  "firma": "2zghacAwp2uJoEHCKuD2Swvsf9WjpOvagGDA8EiZIagYxb0jTna4/aW+u9iUBEU2PzCBeIHhSAv1/sndRB5CCw=="
+  "version": "3.40.0",
+  "fecha": "2026-12-16",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.40.0/SuperSoftPnP_Setup_v3.40.0.exe",
+  "sha256": "6647a76e9c6a49c38eae91cdfea66b98ba2bfd9464a0810ffba40a9721a3f666",
+  "tamano": 81286764,
+  "notas": "Etiquetas, informes y catálogo se abren en la PC desde donde se piden",
+  "firma": "p4VJMD+9AGDMIBB3hymzMV0HA42ECfJjEBD8EDixcw0l31HF4LLo/JC5cKcHSYa+laXzqIiSDEdSmQRw4v6FCA=="
 }
