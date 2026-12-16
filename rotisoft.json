@@ -1,10 +1,10 @@
 {
   "canal": "rotisoft",
-  "version": "3.47.0",
+  "version": "3.48.0",
   "fecha": "2026-12-16",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.47.0/RotiSoft_Setup_v3.47.0.exe",
-  "sha256": "418f8fb4c254f1ce03cf780b7cc70eb4303f4e728053fe8d9508f93c7ddf9391",
-  "tamano": 84309939,
-  "notas": "Etiquetas, informes y catálogo se abren en la PC desde donde se piden",
-  "firma": "prhHJbwVAlU8tbYF9osxHHLUIst+cZ1sLf1NnriRA9qEVCCe1VzvliYLnOmPmzH6n2KclF6wsA0mp5iRgxFpBg=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.48.0/RotiSoft_Setup_v3.48.0.exe",
+  "sha256": "7ca943e3f7f26624ef8d8b0c99904eb96dfeee8fa8fb3c0cb389040d2d5d863b",
+  "tamano": 84339445,
+  "notas": "La factura emitida no cambia: se reimprime como salió aunque cambien la venta, el artículo o el cliente",
+  "firma": "KLETlkXOQSECJKKDg1vhR3AFkWAqxyD/w/EyKaCfdZCu91m6uF9h01y1z4PDKbRelPUw5ArSb1oCwG/dlvvIBA=="
 }
