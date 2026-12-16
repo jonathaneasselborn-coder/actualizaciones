@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.34.0",
-  "fecha": "2026-12-12",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.34.0/SoftPnP_Setup_v3.34.0.exe",
-  "sha256": "7aad1d9a9f434c730b3697f2c97589e4536c0fc12c11223316bb02e5ad70911f",
-  "tamano": 66482155,
-  "notas": "Unir dos fichas del mismo cliente sin perder nada, y los botones de cada comprobante siempre en su lugar",
-  "firma": "p25XiWavvutyj6MjbwS7iypFB/kw4qUxNFZqKvDTdraYEgXaC35/ZkwypNM5eRvTdySbcRuYNKXlzkjKsSL3Dw=="
+  "version": "3.35.0",
+  "fecha": "2026-12-16",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.35.0/SoftPnP_Setup_v3.35.0.exe",
+  "sha256": "bb12cd44d7589b4d05e06aada44ff482ab61a0c05b044e012524eea1117956c6",
+  "tamano": 66499851,
+  "notas": "Etiquetas, informes y catálogo se abren en la PC desde donde se piden",
+  "firma": "+0jATdwqVyFxFE9yA65mdhpAx/f3LIexU5oFoo7AQZuy5U3Xb9BX8h/M+gQlmatwSXFoIoFJRXo+lQb2LJ5wDg=="
 }
