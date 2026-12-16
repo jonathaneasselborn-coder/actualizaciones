@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.59.0",
-  "fecha": "2026-12-11",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.59.0/ServiPnP_Setup_v1.59.0.exe",
-  "sha256": "a3c2af9bdde2163fdf5ed96c4ffd6b979248fa9bbb75b646ccd0c5e79ef3a76d",
-  "tamano": 38638747,
-  "notas": "Unir dos fichas del mismo cliente: con DNI y sin DNI, desde el aviso, la ficha o Duplicados",
-  "firma": "RaAMYPNo+g6edSin4v49MbqphH5XJHX5i51kxfVeJUB22yMIXs09xD27PEV3vutw8NvoO+hCPQ5c1m4MQl/eCg=="
+  "version": "1.60.0",
+  "fecha": "2026-12-16",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.60.0/ServiPnP_Setup_v1.60.0.exe",
+  "sha256": "443edc80f1bda75e5f17c72455469e780bdebbad8942d612c7d822c34a1e3e11",
+  "tamano": 38664478,
+  "notas": "La factura emitida no cambia: se reimprime como salió aunque cambien la orden, la venta o el cliente",
+  "firma": "n8EZfFBNZ0jcPRCEnN6aavzv4mwEHMkbCJGUlG4eZ6kGZTe9CBST37nTf/ncP8lEVWSbDLBrdVMmYhpazkYRDA=="
 }
