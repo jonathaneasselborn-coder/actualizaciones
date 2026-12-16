@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.40.0",
+  "version": "3.41.0",
   "fecha": "2026-12-16",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.40.0/SuperSoftPnP_Setup_v3.40.0.exe",
-  "sha256": "6647a76e9c6a49c38eae91cdfea66b98ba2bfd9464a0810ffba40a9721a3f666",
-  "tamano": 81286764,
-  "notas": "Etiquetas, informes y catálogo se abren en la PC desde donde se piden",
-  "firma": "p4VJMD+9AGDMIBB3hymzMV0HA42ECfJjEBD8EDixcw0l31HF4LLo/JC5cKcHSYa+laXzqIiSDEdSmQRw4v6FCA=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.41.0/SuperSoftPnP_Setup_v3.41.0.exe",
+  "sha256": "17229fe0e6159879fbd180192b477dc72b23a8f9c76a8a6a3ff022b968b5a011",
+  "tamano": 81329150,
+  "notas": "La factura emitida no cambia: se reimprime como salió aunque cambien la venta, el artículo o el cliente",
+  "firma": "TBW8VOWuIqRdEi1nQjBRtBY7f2t7IONP5x5vMaZGzfRXvsSr9b2uCDxrafwBApUi4aJ9ASj5a+kNMsd+/HuPBg=="
 }
