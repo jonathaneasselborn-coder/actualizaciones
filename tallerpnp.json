@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.4.0",
-  "fecha": "2026-12-16",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.4.0/TallerPnP_Setup_v1.4.0.exe",
-  "sha256": "e8f70b6b55f66f4b5e16a663328ef6cf147f3858661aa286da08c02b633b2471",
-  "tamano": 38396313,
-  "notas": "La factura emitida no cambia: se reimprime como salió aunque cambien la orden, la venta o el cliente",
-  "firma": "VHi1C1TZ1bWhwWFIHggRF7jrrClgwKcjTrumdzfisLPs+ItWBVE6dF+ATCcrZnTxwYxZjC4yvCQupaZO/LjRBg=="
+  "version": "1.5.0",
+  "fecha": "2026-12-17",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.5.0/TallerPnP_Setup_v1.5.0.exe",
+  "sha256": "5d209594c1474e68ead256817cf5203f0ac7b433772d61cdd2c876f1b9b92ae0",
+  "tamano": 38429402,
+  "notas": "Volver a facturar una factura anulada por notas de crédito, y revisar con ARCA las facturas viejas",
+  "firma": "nIZhr7QnIwFJRo6HKok2XATJfAUpmwDxHvJ9wydDq9gzAarfZyXPQ9zIrpgL7uBEnseLJiEvfWsi5zplseHFBw=="
 }
