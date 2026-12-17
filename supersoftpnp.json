@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.41.0",
-  "fecha": "2026-12-16",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.41.0/SuperSoftPnP_Setup_v3.41.0.exe",
-  "sha256": "17229fe0e6159879fbd180192b477dc72b23a8f9c76a8a6a3ff022b968b5a011",
-  "tamano": 81329150,
-  "notas": "La factura emitida no cambia: se reimprime como salió aunque cambien la venta, el artículo o el cliente",
-  "firma": "TBW8VOWuIqRdEi1nQjBRtBY7f2t7IONP5x5vMaZGzfRXvsSr9b2uCDxrafwBApUi4aJ9ASj5a+kNMsd+/HuPBg=="
+  "version": "3.42.0",
+  "fecha": "2026-12-17",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.42.0/SuperSoftPnP_Setup_v3.42.0.exe",
+  "sha256": "075e442bcc092f7cd0d514518c8527bb223fb031cc26bc7d47b57aef90fe5cc2",
+  "tamano": 81378303,
+  "notas": "Volver a facturar una factura anulada por notas de crédito, y revisar con ARCA las facturas viejas",
+  "firma": "UVNAGTGAcgEPHHHp1N5Uv5qAX0BcQ/1Or4bpaP3ngNEPQNBJBXS5D26OK0D4Vq36yDN1VmZXnvUunoaGEQFUDw=="
 }
