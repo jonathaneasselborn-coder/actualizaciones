@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.36.0",
-  "fecha": "2026-12-16",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.36.0/SoftPnP_Setup_v3.36.0.exe",
-  "sha256": "16e3d57241b6b9486c1bcaf83c5a6a5a1ecfc59ea58b2ab687d4b3cfe8396031",
-  "tamano": 66530599,
-  "notas": "La factura emitida no cambia: se reimprime como salió aunque cambien la venta, el artículo o el cliente",
-  "firma": "R0qDMvlvbMZEpPMTkA+RSLKnsn2IiwbJRsR2o/fKV4DZ/Ofq0UG1ccUd7SzkU5Tqfb/SakM6aDK9cXQviv7xAQ=="
+  "version": "3.37.0",
+  "fecha": "2026-12-17",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.37.0/SoftPnP_Setup_v3.37.0.exe",
+  "sha256": "c539b37a6789a3d5a151ff1291ba1e8b9340f0d87a01c477e1737ca157494ac9",
+  "tamano": 66585046,
+  "notas": "Volver a facturar una factura anulada por notas de crédito, y revisar con ARCA las facturas viejas",
+  "firma": "x9IMpg5LbKnRUWKax5yIsWPo4lS0NSrP/DrF7/1+T+iYGHVL1E8WIGdlrdy0EIQsyzumIXYtlq+YLDONoh5PAQ=="
 }
