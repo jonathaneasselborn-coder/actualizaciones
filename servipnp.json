@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.60.0",
-  "fecha": "2026-12-16",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.60.0/ServiPnP_Setup_v1.60.0.exe",
-  "sha256": "443edc80f1bda75e5f17c72455469e780bdebbad8942d612c7d822c34a1e3e11",
-  "tamano": 38664478,
-  "notas": "La factura emitida no cambia: se reimprime como salió aunque cambien la orden, la venta o el cliente",
-  "firma": "n8EZfFBNZ0jcPRCEnN6aavzv4mwEHMkbCJGUlG4eZ6kGZTe9CBST37nTf/ncP8lEVWSbDLBrdVMmYhpazkYRDA=="
+  "version": "1.61.0",
+  "fecha": "2026-12-17",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.61.0/ServiPnP_Setup_v1.61.0.exe",
+  "sha256": "270d3fabc4677172a4a144d47a270099753a03f973f4d71ce28f0ae2e111d328",
+  "tamano": 38690566,
+  "notas": "Volver a facturar una factura anulada por notas de crédito, y revisar con ARCA las facturas viejas",
+  "firma": "FsatNQy5QTQzcFiZq588ja/snVlAClBDOBq0Kad3qpjJ5W/GYTpFGX/dNwNAPkHJMpDmlmVo89kNGZjwW+veBg=="
 }
