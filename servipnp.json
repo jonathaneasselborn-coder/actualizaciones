@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.61.0",
-  "fecha": "2026-12-17",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.61.0/ServiPnP_Setup_v1.61.0.exe",
-  "sha256": "270d3fabc4677172a4a144d47a270099753a03f973f4d71ce28f0ae2e111d328",
-  "tamano": 38690566,
-  "notas": "Volver a facturar una factura anulada por notas de crédito, y revisar con ARCA las facturas viejas",
-  "firma": "FsatNQy5QTQzcFiZq588ja/snVlAClBDOBq0Kad3qpjJ5W/GYTpFGX/dNwNAPkHJMpDmlmVo89kNGZjwW+veBg=="
+  "version": "1.62.0",
+  "fecha": "2026-12-21",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.62.0/ServiPnP_Setup_v1.62.0.exe",
+  "sha256": "af8fa6a3ba4496528071cde7254e0d545a2c41636a9c07c69629c9fcfdd4f409",
+  "tamano": 38703198,
+  "notas": "Presupuesto rápido: imprimir el carrito de Ventas sin hacer la venta, y cargar un presupuesto en el carrito para cobrarlo",
+  "firma": "yPZJvce+UPYOnsT4g8HdRepkG7uI5gSdhT2ldiSJNtwyi/pnW7phoIJ1xjnxmN2AZ2FTtWEYQjCkoW8SAWBeBQ=="
 }
