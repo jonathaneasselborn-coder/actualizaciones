@@ -1,10 +1,10 @@
 {
   "canal": "rotisoft",
-  "version": "3.49.0",
-  "fecha": "2026-12-17",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.49.0/RotiSoft_Setup_v3.49.0.exe",
-  "sha256": "4fb53788f7f6aa6a4a200af803fa42e8807a675ed476155f254ff3a4b47ff1d4",
-  "tamano": 84398284,
-  "notas": "Volver a facturar una factura anulada por notas de crédito, y revisar con ARCA las facturas viejas",
-  "firma": "oYkU6++KtBnvCXYCXnexgDxyDN+j0BZXsoUw+XNsO6K9LTYpMXKhF/CcmjvPdK2SjnHUQ6imUbU/RiC8CRy4Dw=="
+  "version": "3.50.0",
+  "fecha": "2026-12-21",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.50.0/RotiSoft_Setup_v3.50.0.exe",
+  "sha256": "27dceafaf0f0437fcc1971ead759efb0331bb28b5b043863df05e5450e234e66",
+  "tamano": 84447061,
+  "notas": "Presupuesto rápido: imprimir el carrito de Ventas sin hacer la venta, y cargar un presupuesto en el carrito para cobrarlo",
+  "firma": "bneN9ekctG4SFP2t4mNVDFuhNwcTqsYpjN8eleQ6rvrWdPvGq9nwRMn7IaAd7l901puTHXrzqJRH6tb3UMs8CQ=="
 }
