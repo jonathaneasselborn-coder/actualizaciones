@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.42.0",
-  "fecha": "2026-12-17",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.42.0/SuperSoftPnP_Setup_v3.42.0.exe",
-  "sha256": "075e442bcc092f7cd0d514518c8527bb223fb031cc26bc7d47b57aef90fe5cc2",
-  "tamano": 81378303,
-  "notas": "Volver a facturar una factura anulada por notas de crédito, y revisar con ARCA las facturas viejas",
-  "firma": "UVNAGTGAcgEPHHHp1N5Uv5qAX0BcQ/1Or4bpaP3ngNEPQNBJBXS5D26OK0D4Vq36yDN1VmZXnvUunoaGEQFUDw=="
+  "version": "3.43.0",
+  "fecha": "2026-12-21",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.43.0/SuperSoftPnP_Setup_v3.43.0.exe",
+  "sha256": "19ef26cfb24ebd784e222fdc0e4c4d1a828a9469943efd3374f624905d50eaab",
+  "tamano": 81459586,
+  "notas": "Presupuesto rápido: imprimir el carrito de Ventas sin hacer la venta, y cargar un presupuesto en el carrito para cobrarlo",
+  "firma": "Q/5yTN2JBlNsDTbE0DOlDzmVo6ldlaYu6idj/uXjg8IuFXIDrTf6HQwv8IPpM44zOYfCikyGAIDHdF3nsheDBQ=="
 }
