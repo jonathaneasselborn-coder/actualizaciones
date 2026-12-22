@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.62.0",
-  "fecha": "2026-12-21",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.62.0/ServiPnP_Setup_v1.62.0.exe",
-  "sha256": "af8fa6a3ba4496528071cde7254e0d545a2c41636a9c07c69629c9fcfdd4f409",
-  "tamano": 38703198,
-  "notas": "Presupuesto rápido: imprimir el carrito de Ventas sin hacer la venta, y cargar un presupuesto en el carrito para cobrarlo",
-  "firma": "yPZJvce+UPYOnsT4g8HdRepkG7uI5gSdhT2ldiSJNtwyi/pnW7phoIJ1xjnxmN2AZ2FTtWEYQjCkoW8SAWBeBQ=="
+  "version": "1.63.0",
+  "fecha": "2026-12-22",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.63.0/ServiPnP_Setup_v1.63.0.exe",
+  "sha256": "3e4ea0f577a85814aa25e962797a8a9730e55f5d201caa8e72d901ad578d59a6",
+  "tamano": 38739820,
+  "notas": "Mandar varios artículos juntos por WhatsApp; y al cobrar cuotas, el pago salda entera la más vieja, la mora que falta se bonifica con un botón y un cobro mal cargado se puede anular",
+  "firma": "RsGtHj2bpYk4ttr+H/T643VqDET5uU6yzdmgclndrHfKe9e9GaWakdy92ThtZRisioU/VeIy550tLurBON7iDw=="
 }
