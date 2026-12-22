@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.63.0",
+  "version": "1.64.0",
   "fecha": "2026-12-22",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.63.0/ServiPnP_Setup_v1.63.0.exe",
-  "sha256": "3e4ea0f577a85814aa25e962797a8a9730e55f5d201caa8e72d901ad578d59a6",
-  "tamano": 38739820,
-  "notas": "Mandar varios artículos juntos por WhatsApp; y al cobrar cuotas, el pago salda entera la más vieja, la mora que falta se bonifica con un botón y un cobro mal cargado se puede anular",
-  "firma": "RsGtHj2bpYk4ttr+H/T643VqDET5uU6yzdmgclndrHfKe9e9GaWakdy92ThtZRisioU/VeIy550tLurBON7iDw=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.64.0/ServiPnP_Setup_v1.64.0.exe",
+  "sha256": "18b57318150e18014b6e9ccbff27d079307ce650c882149e554b73418ad081cb",
+  "tamano": 38743542,
+  "notas": "Al bonificar la mora de una cuota se puede escribir cuánto: el resto queda debiendo",
+  "firma": "xlOjYnYkYTFtr+dfJ60UVbZJPEbuZVaCqidxE4WPABnO6qon4WoGRxChohDKlNLQ1zI8Lktx5JvUQ+Q/bqXeCw=="
 }
