@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "fecha": "2026-12-22",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.7.0/TallerPnP_Setup_v1.7.0.exe",
-  "sha256": "175690cbbabb0dc3421f951542bf75ea207a34b918233139cc6c7957af46db67",
-  "tamano": 38475047,
-  "notas": "Mandar varios artículos juntos por WhatsApp; y al cobrar cuotas, el pago salda entera la más vieja, la mora que falta se bonifica con un botón y un cobro mal cargado se puede anular",
-  "firma": "XzGOlr7eFiDNnMk2JzM2FUvBRtcUUNp1qQsF8l13Nsei8wRpHDC12Bkr6sq+2OGHYouXG/ZULbY9S2Lf8cz2Dw=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.8.0/TallerPnP_Setup_v1.8.0.exe",
+  "sha256": "5d8a4df823ce6a33da52d8b10b6322a4c06eeabde6bfbf08249d5ef6f19aecdd",
+  "tamano": 38476784,
+  "notas": "Al bonificar la mora de una cuota se puede escribir cuánto: el resto queda debiendo",
+  "firma": "vecEHyYO4nTW/brFM1a1eg2OXFFLutreMFD0QyNqnK9YaFgkJNfS0CtpT0eGUryTD+NcFJ0hSNevXlwXPB8tBA=="
 }
