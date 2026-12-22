@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.6.0",
-  "fecha": "2026-12-21",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.6.0/TallerPnP_Setup_v1.6.0.exe",
-  "sha256": "ccca4b79fa544cf73ad493bbf05e51d116dadd51714273b9bef485eae6056217",
-  "tamano": 38446027,
-  "notas": "Presupuesto rápido: imprimir el carrito de Ventas sin hacer la venta, y cargar un presupuesto en el carrito para cobrarlo",
-  "firma": "3/pMrfliBDm06y8U+LVUsx24yH3Lj9ZURUpb9H/ftqer67YnAcB6a8sVJhbu0KTy4YsJda2ulAcStXPsVtoKAw=="
+  "version": "1.7.0",
+  "fecha": "2026-12-22",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.7.0/TallerPnP_Setup_v1.7.0.exe",
+  "sha256": "175690cbbabb0dc3421f951542bf75ea207a34b918233139cc6c7957af46db67",
+  "tamano": 38475047,
+  "notas": "Mandar varios artículos juntos por WhatsApp; y al cobrar cuotas, el pago salda entera la más vieja, la mora que falta se bonifica con un botón y un cobro mal cargado se puede anular",
+  "firma": "XzGOlr7eFiDNnMk2JzM2FUvBRtcUUNp1qQsF8l13Nsei8wRpHDC12Bkr6sq+2OGHYouXG/ZULbY9S2Lf8cz2Dw=="
 }
