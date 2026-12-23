@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.64.0",
-  "fecha": "2026-12-22",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.64.0/ServiPnP_Setup_v1.64.0.exe",
-  "sha256": "18b57318150e18014b6e9ccbff27d079307ce650c882149e554b73418ad081cb",
-  "tamano": 38743542,
-  "notas": "Al bonificar la mora de una cuota se puede escribir cuánto: el resto queda debiendo",
-  "firma": "xlOjYnYkYTFtr+dfJ60UVbZJPEbuZVaCqidxE4WPABnO6qon4WoGRxChohDKlNLQ1zI8Lktx5JvUQ+Q/bqXeCw=="
+  "version": "1.65.0",
+  "fecha": "2026-12-23",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.65.0/ServiPnP_Setup_v1.65.0.exe",
+  "sha256": "d9fde480123c43cf157d6c507064c2c469a48a83435b8c6cf97ba7e5b670464c",
+  "tamano": 38761946,
+  "notas": "Los equipos que quedan en Abandono se pueden pasar a Equipos usados; el plazo para retirarlos, con un texto acorde a la ley; e Ingresos Brutos de Entre Ríos en la Factura B",
+  "firma": "ZHB6lWiklRGi19kbznkyUXQ4Ltodg4EZXwc1axiWrwcA7X/B+2n7selVkrcxTQkmu4lj7Yyw5wO9TLCf1OXIAw=="
 }
