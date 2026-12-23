@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.8.0",
-  "fecha": "2026-12-22",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.8.0/TallerPnP_Setup_v1.8.0.exe",
-  "sha256": "5d8a4df823ce6a33da52d8b10b6322a4c06eeabde6bfbf08249d5ef6f19aecdd",
-  "tamano": 38476784,
-  "notas": "Al bonificar la mora de una cuota se puede escribir cuánto: el resto queda debiendo",
-  "firma": "vecEHyYO4nTW/brFM1a1eg2OXFFLutreMFD0QyNqnK9YaFgkJNfS0CtpT0eGUryTD+NcFJ0hSNevXlwXPB8tBA=="
+  "version": "1.9.0",
+  "fecha": "2026-12-23",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.9.0/TallerPnP_Setup_v1.9.0.exe",
+  "sha256": "8c0657b51e8b7c194ccfa8aeebaa063e27412f1ade30324a1ef5dba0c7b8674b",
+  "tamano": 38498148,
+  "notas": "Los equipos que quedan en Abandono se pueden pasar a Equipos usados; el plazo para retirarlos, con un texto acorde a la ley; e Ingresos Brutos de Entre Ríos en la Factura B",
+  "firma": "jyB2jGdvChIlFfuj8mqIxuqaAbmXoz4UfySOGTKqIjP3dFPsg2Ck2l+T/q23ownX2J+jJb87eanSOGuNsuUmCw=="
 }
