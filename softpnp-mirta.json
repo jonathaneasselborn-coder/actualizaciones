@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.38.0",
-  "fecha": "2026-12-21",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.38.0/SoftPnP_Setup_v3.38.0.exe",
-  "sha256": "5609d57d17365060136665cf34c4fd2dc17994850e4a96c22d4e1b3589793bf8",
-  "tamano": 66628259,
-  "notas": "Presupuesto rápido: imprimir el carrito de Ventas sin hacer la venta",
-  "firma": "bzauE11XBvb+K4eBNPYcNDXU6ofgtvMM7iEDncED38J0T4S11GGFA8L2C1sLk7/gQiEWE48N4Mh0SK+h+gS4DQ=="
+  "version": "3.39.0",
+  "fecha": "2026-12-23",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.39.0/SoftPnP_Setup_v3.39.0.exe",
+  "sha256": "d43ba289f09c5b9626c1c0aa9d05b3408f1c3f4af9bebecabe75f5d61144487e",
+  "tamano": 66639913,
+  "notas": "La factura muestra los porcentajes con sus decimales; las copias de versiones anteriores se restauran sin dejar pantallas con error; e Ingresos Brutos de Entre Ríos en la Factura B",
+  "firma": "QsaaT7xu8Xk66T6UhxYNVgWgvTzJzqUPcEAzvV1Ncz3+zobDvQHDQxO1yzXBptv2bR7AzxTZJ19++NqVURdtCw=="
 }
