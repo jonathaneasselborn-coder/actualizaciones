@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.43.0",
-  "fecha": "2026-12-21",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.43.0/SuperSoftPnP_Setup_v3.43.0.exe",
-  "sha256": "19ef26cfb24ebd784e222fdc0e4c4d1a828a9469943efd3374f624905d50eaab",
-  "tamano": 81459586,
-  "notas": "Presupuesto rápido: imprimir el carrito de Ventas sin hacer la venta, y cargar un presupuesto en el carrito para cobrarlo",
-  "firma": "Q/5yTN2JBlNsDTbE0DOlDzmVo6ldlaYu6idj/uXjg8IuFXIDrTf6HQwv8IPpM44zOYfCikyGAIDHdF3nsheDBQ=="
+  "version": "3.44.0",
+  "fecha": "2026-12-23",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.44.0/SuperSoftPnP_Setup_v3.44.0.exe",
+  "sha256": "06db99cc19240cab16cfbb45bf6309fc1542bf61ef1e6c1754d8faaaad4fb5af",
+  "tamano": 81470705,
+  "notas": "La factura muestra los porcentajes con sus decimales; las copias de versiones anteriores se restauran sin dejar pantallas con error; e Ingresos Brutos de Entre Ríos en la Factura B",
+  "firma": "ounKdBq1iJ0/g9oGQ/q/nWH0t6j3zAqelyVnsIvHaSiinNLtWX0yMfJvO9DJqDXGmiUX/80dNWD53FFCiaUBCw=="
 }
