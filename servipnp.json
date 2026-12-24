@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.65.0",
-  "fecha": "2026-12-23",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.65.0/ServiPnP_Setup_v1.65.0.exe",
-  "sha256": "d9fde480123c43cf157d6c507064c2c469a48a83435b8c6cf97ba7e5b670464c",
-  "tamano": 38761946,
-  "notas": "Los equipos que quedan en Abandono se pueden pasar a Equipos usados; el plazo para retirarlos, con un texto acorde a la ley; e Ingresos Brutos de Entre Ríos en la Factura B",
-  "firma": "ZHB6lWiklRGi19kbznkyUXQ4Ltodg4EZXwc1axiWrwcA7X/B+2n7selVkrcxTQkmu4lj7Yyw5wO9TLCf1OXIAw=="
+  "version": "1.66.0",
+  "fecha": "2026-12-24",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.66.0/ServiPnP_Setup_v1.66.0.exe",
+  "sha256": "cb61b84136392863816cb929436067e20b1c1237decc6ca2ea217bfb67ff7d66",
+  "tamano": 38768755,
+  "notas": "Lo que se imprime sale por la impresora elegida; los puestos pueden usar las impresoras del servidor sin instalarlas; un botón «Probar» para ver por dónde sale; y el ticket de una venta en cuotas trae el total y cada vencimiento",
+  "firma": "yFKVJJmDjq0qU/ykS1+FrmWSLeiHouc5S9PboK6CcTK9kKLI3RkJ+pfxOU10SfkKtT/CwCJI0/NrHWDc4y3VAA=="
 }
