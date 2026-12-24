@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.39.0",
-  "fecha": "2026-12-23",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.39.0/SoftPnP_Setup_v3.39.0.exe",
-  "sha256": "d43ba289f09c5b9626c1c0aa9d05b3408f1c3f4af9bebecabe75f5d61144487e",
-  "tamano": 66639913,
-  "notas": "La factura muestra los porcentajes con sus decimales; las copias de versiones anteriores se restauran sin dejar pantallas con error; e Ingresos Brutos de Entre Ríos en la Factura B",
-  "firma": "QsaaT7xu8Xk66T6UhxYNVgWgvTzJzqUPcEAzvV1Ncz3+zobDvQHDQxO1yzXBptv2bR7AzxTZJ19++NqVURdtCw=="
+  "version": "3.40.0",
+  "fecha": "2026-12-24",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.40.0/SoftPnP_Setup_v3.40.0.exe",
+  "sha256": "14f92bb973c54701b7fd704a2dc1c8863adbb9281f577eb26a7d02ab25161e6c",
+  "tamano": 66647238,
+  "notas": "Lo que se imprime directo sale siempre por la impresora elegida en Configuración",
+  "firma": "JPYXhrpCuJbg3TF9FUTEnYYRViG7vNljB5L2MmS+npdw9RTjpybSF7y2XvuHDCot22H4zg9WyY87d+1u5072CQ=="
 }
