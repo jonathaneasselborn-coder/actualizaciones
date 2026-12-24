@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.9.0",
-  "fecha": "2026-12-23",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.9.0/TallerPnP_Setup_v1.9.0.exe",
-  "sha256": "8c0657b51e8b7c194ccfa8aeebaa063e27412f1ade30324a1ef5dba0c7b8674b",
-  "tamano": 38498148,
-  "notas": "Los equipos que quedan en Abandono se pueden pasar a Equipos usados; el plazo para retirarlos, con un texto acorde a la ley; e Ingresos Brutos de Entre Ríos en la Factura B",
-  "firma": "jyB2jGdvChIlFfuj8mqIxuqaAbmXoz4UfySOGTKqIjP3dFPsg2Ck2l+T/q23ownX2J+jJb87eanSOGuNsuUmCw=="
+  "version": "1.10.0",
+  "fecha": "2026-12-24",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.10.0/TallerPnP_Setup_v1.10.0.exe",
+  "sha256": "8c646e5d333fe93e1830884c9b2e3c56d7270b91512a915e05f39b071d4eb7c8",
+  "tamano": 38507043,
+  "notas": "Lo que se imprime sale por la impresora elegida; los puestos pueden usar las impresoras del servidor sin instalarlas; el ticket de una venta en cuotas trae el total y cada vencimiento; y las etiquetas con código de barras salen directo",
+  "firma": "OsMzCBQkRXsRkshBKNhho0yzrwhj1+iD7QZjSaYyNg5LJk8xXw8J06pP+CEIE7UhCkFsh/4Qc8l7cMpZp+OkDA=="
 }
