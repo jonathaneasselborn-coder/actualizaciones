@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.66.0",
+  "version": "1.66.1",
   "fecha": "2026-12-24",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.66.0/ServiPnP_Setup_v1.66.0.exe",
-  "sha256": "cb61b84136392863816cb929436067e20b1c1237decc6ca2ea217bfb67ff7d66",
-  "tamano": 38768755,
-  "notas": "Lo que se imprime sale por la impresora elegida; los puestos pueden usar las impresoras del servidor sin instalarlas; un botón «Probar» para ver por dónde sale; y el ticket de una venta en cuotas trae el total y cada vencimiento",
-  "firma": "yFKVJJmDjq0qU/ykS1+FrmWSLeiHouc5S9PboK6CcTK9kKLI3RkJ+pfxOU10SfkKtT/CwCJI0/NrHWDc4y3VAA=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.66.1/ServiPnP_Setup_v1.66.1.exe",
+  "sha256": "5421e8534f7304802dc10b952813684902e35a1f2e1497fc8a6250ea1713a894",
+  "tamano": 38766556,
+  "notas": "Las etiquetas de Equipos usados y de Ingreso de mercadería salen directo por la impresora de etiquetas",
+  "firma": "1eR+qPW9CtLFs+13D2E2iznFyyC4ln8AOuFBi7dhyg/uqoa0UGSMP9mabtDjzV/ryZULUCpz0k31hdX0kqDECg=="
 }
