@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.44.0",
-  "fecha": "2026-12-23",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.44.0/SuperSoftPnP_Setup_v3.44.0.exe",
-  "sha256": "06db99cc19240cab16cfbb45bf6309fc1542bf61ef1e6c1754d8faaaad4fb5af",
-  "tamano": 81470705,
-  "notas": "La factura muestra los porcentajes con sus decimales; las copias de versiones anteriores se restauran sin dejar pantallas con error; e Ingresos Brutos de Entre Ríos en la Factura B",
-  "firma": "ounKdBq1iJ0/g9oGQ/q/nWH0t6j3zAqelyVnsIvHaSiinNLtWX0yMfJvO9DJqDXGmiUX/80dNWD53FFCiaUBCw=="
+  "version": "3.45.0",
+  "fecha": "2026-12-24",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.45.0/SuperSoftPnP_Setup_v3.45.0.exe",
+  "sha256": "12cac13b1d5390781d51c8ce71a635e4c2386ce717fcc981de86c25b6b02f266",
+  "tamano": 81486189,
+  "notas": "Lo que se imprime directo sale siempre por la impresora elegida en Configuración",
+  "firma": "hkGZCNa0Y7NjL/5jFSaIxp3s0dT5FSmeu3kaQlWeV8WhXXnT3dAztc2IHUmihjENi3O3+3XMZHhEcWrMJQpSDw=="
 }
