@@ -1,10 +1,10 @@
 {
   "canal": "rotisoft",
-  "version": "3.51.0",
-  "fecha": "2026-12-23",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.51.0/RotiSoft_Setup_v3.51.0.exe",
-  "sha256": "8a4a40141217def35d9aa513a624d7b2e7d8e106cae0ff3e4df20f43960d632b",
-  "tamano": 84461815,
-  "notas": "La factura muestra el envío y los porcentajes con sus decimales; las copias de versiones anteriores se restauran sin dejar pantallas con error; e Ingresos Brutos de Entre Ríos en la Factura B",
-  "firma": "LmPdSACu8ObqKaOJBrEGd47CqRQm4uSivxKhMu5AtW6R6c0zthG5ndFmUhMT1aMJYB+RFXGB22+D8CXOZdlnDw=="
+  "version": "3.52.0",
+  "fecha": "2026-12-24",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.52.0/RotiSoft_Setup_v3.52.0.exe",
+  "sha256": "c26168fb70ec014924f2f259c22d5c614c6227667a84add9faa054905adfa1ed",
+  "tamano": 84480017,
+  "notas": "Lo que se imprime directo sale siempre por la impresora elegida en Configuración",
+  "firma": "XdwMi74ytYu6oHIlEJTlGTWNa9VH7T5KfiMWC82qMq181M1OxeCybmMRW1tf9OGnt4o0h1rBpAklj8lrweesBQ=="
 }
