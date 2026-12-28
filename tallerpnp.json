@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.10.0",
-  "fecha": "2026-12-24",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.10.0/TallerPnP_Setup_v1.10.0.exe",
-  "sha256": "8c646e5d333fe93e1830884c9b2e3c56d7270b91512a915e05f39b071d4eb7c8",
-  "tamano": 38507043,
-  "notas": "Lo que se imprime sale por la impresora elegida; los puestos pueden usar las impresoras del servidor sin instalarlas; el ticket de una venta en cuotas trae el total y cada vencimiento; y las etiquetas con código de barras salen directo",
-  "firma": "OsMzCBQkRXsRkshBKNhho0yzrwhj1+iD7QZjSaYyNg5LJk8xXw8J06pP+CEIE7UhCkFsh/4Qc8l7cMpZp+OkDA=="
+  "version": "1.11.0",
+  "fecha": "2026-12-28",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.11.0/TallerPnP_Setup_v1.11.0.exe",
+  "sha256": "c1ac4c592a925ee7a7c02c2d6d32962c48eae321493436785801b1510dea6043",
+  "tamano": 38511827,
+  "notas": "Restaurar una copia de seguridad funciona también con los puestos trabajando y, si la copia no sirve, vuelven solos los datos de ahora",
+  "firma": "wo8nNaU3I4XItqthx4ft9HdY0eeBfiJidZqo0YCdn84Pw1QvNliA86lSZzJGHeUMMLAbttSMqzBt4ltrE0kRCA=="
 }
