@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.46.0",
+  "version": "3.47.0",
   "fecha": "2026-12-28",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.46.0/SuperSoftPnP_Setup_v3.46.0.exe",
-  "sha256": "96668d93ac45f51374a4d884c0936e9e3aceafbb44a0d3e7f6e5fe843be0a391",
-  "tamano": 81505420,
-  "notas": "Los permisos de cada usuario se cumplen en todo el sistema, y restaurar una copia de seguridad la revisa antes de tocar nada",
-  "firma": "hRKDbRlvHdNAIbyx8MRiJzIBMHUhTSp1K7aD5Bv+unAkbxv9q95NY45UVeE0sBcZ0LuKlG2KK+YrVzc4xhvgCQ=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.47.0/SuperSoftPnP_Setup_v3.47.0.exe",
+  "sha256": "0baeac64e6bfa99d674abc2b630e0136032aae79960a24839e039c7a928ea138",
+  "tamano": 81516737,
+  "notas": "Con varias cajas vendiendo a la vez, el stock y los saldos dan siempre justo",
+  "firma": "8Wpk+BzngbCRrHbGcaR9E2Hjxejqv7Sq803G22XXrXclNB280ixoM1Zj1vF6sLpszqmQDRvfhSFb0G4/M9odDg=="
 }
