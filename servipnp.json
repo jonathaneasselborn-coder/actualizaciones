@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.67.0",
+  "version": "1.68.0",
   "fecha": "2026-12-28",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.67.0/ServiPnP_Setup_v1.67.0.exe",
-  "sha256": "941126535833f3a775601c4dd5afe755b3ed2e4d8968a918f02a9b369fdaa09e",
-  "tamano": 38801488,
-  "notas": "Las claves de los clientes de Abonos, cifradas con una contraseña de recuperación; un permiso propio para Abonos; y restaurar una copia con los puestos trabajando",
-  "firma": "L7YZhvWng8CRUAFfPuCob8M/zMDCfFHsu/O/Fakm0EVjLiuGDFLaowIQBvrw/kXbURqwmJxk17OyUwIf01hBAw=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.68.0/ServiPnP_Setup_v1.68.0.exe",
+  "sha256": "7a903c8eaae82fd47a45281144a432a95e49c2b463de06c12998e428672a0794",
+  "tamano": 38806221,
+  "notas": "Con varias PC vendiendo y cobrando a la vez, el stock y los saldos dan siempre justo",
+  "firma": "LU438lIh2CFzVBivcWzPbLyKSm/W0Wl6Y1PzkCPlw+ElUmOtkIXk4IdSz5UcurhHhqnLO4q3f1/Gsog5bFumAA=="
 }
