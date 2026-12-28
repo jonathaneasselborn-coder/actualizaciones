@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.41.0",
+  "version": "3.42.0",
   "fecha": "2026-12-28",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.41.0/SoftPnP_Setup_v3.41.0.exe",
-  "sha256": "5dd6b9eec63b5ef1caa01f5948ce47aef622e8e303e7439726406269cbdc76fb",
-  "tamano": 66668460,
-  "notas": "Los permisos de cada usuario se cumplen en todo el sistema, y restaurar una copia de seguridad la revisa antes de tocar nada",
-  "firma": "knTBF0y/G2Ohk8hG1cduiWiZGZhwhEEnISVhTk1B1y5DiAiqFsDroKJBEQF8fz4x08u3bv6cYge+6JkGUmu8CQ=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.42.0/SoftPnP_Setup_v3.42.0.exe",
+  "sha256": "c17352fee26dff4140cce39a3158ad524a66ed29e8059c1d36984346adae105c",
+  "tamano": 66681908,
+  "notas": "Con varias cajas vendiendo a la vez, el stock y los saldos dan siempre justo",
+  "firma": "Sghod8SmRF7e7O40K94yd7uLVe/UTjPS+H33MtZplObQ9vAR0+/vpm15czanzrHkpqUTcMOaHmOCBDiM+dp7Aw=="
 }
