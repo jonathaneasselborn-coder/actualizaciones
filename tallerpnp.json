@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "fecha": "2026-12-28",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.11.0/TallerPnP_Setup_v1.11.0.exe",
-  "sha256": "c1ac4c592a925ee7a7c02c2d6d32962c48eae321493436785801b1510dea6043",
-  "tamano": 38511827,
-  "notas": "Restaurar una copia de seguridad funciona también con los puestos trabajando y, si la copia no sirve, vuelven solos los datos de ahora",
-  "firma": "wo8nNaU3I4XItqthx4ft9HdY0eeBfiJidZqo0YCdn84Pw1QvNliA86lSZzJGHeUMMLAbttSMqzBt4ltrE0kRCA=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.12.0/TallerPnP_Setup_v1.12.0.exe",
+  "sha256": "264c4ea70e1322b35f3ee4209dc6126d5fbe589c44db2c12852313d7881f4c55",
+  "tamano": 38517533,
+  "notas": "Con varias PC vendiendo y cobrando a la vez, el stock y los saldos dan siempre justo",
+  "firma": "Fm2pTTjQNDQqPXCS1NR5ep6w+c+uEFLc4Iaqx5Ufv0SqQudfLqILwWA0uqPi8SQJ3swS/OjIVej1TCmXqiNfAA=="
 }
