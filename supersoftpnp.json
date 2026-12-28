@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.45.0",
-  "fecha": "2026-12-24",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.45.0/SuperSoftPnP_Setup_v3.45.0.exe",
-  "sha256": "12cac13b1d5390781d51c8ce71a635e4c2386ce717fcc981de86c25b6b02f266",
-  "tamano": 81486189,
-  "notas": "Lo que se imprime directo sale siempre por la impresora elegida en Configuración",
-  "firma": "hkGZCNa0Y7NjL/5jFSaIxp3s0dT5FSmeu3kaQlWeV8WhXXnT3dAztc2IHUmihjENi3O3+3XMZHhEcWrMJQpSDw=="
+  "version": "3.46.0",
+  "fecha": "2026-12-28",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.46.0/SuperSoftPnP_Setup_v3.46.0.exe",
+  "sha256": "96668d93ac45f51374a4d884c0936e9e3aceafbb44a0d3e7f6e5fe843be0a391",
+  "tamano": 81505420,
+  "notas": "Los permisos de cada usuario se cumplen en todo el sistema, y restaurar una copia de seguridad la revisa antes de tocar nada",
+  "firma": "hRKDbRlvHdNAIbyx8MRiJzIBMHUhTSp1K7aD5Bv+unAkbxv9q95NY45UVeE0sBcZ0LuKlG2KK+YrVzc4xhvgCQ=="
 }
