@@ -1,10 +1,10 @@
 {
   "canal": "rotisoft",
-  "version": "3.52.0",
-  "fecha": "2026-12-24",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.52.0/RotiSoft_Setup_v3.52.0.exe",
-  "sha256": "c26168fb70ec014924f2f259c22d5c614c6227667a84add9faa054905adfa1ed",
-  "tamano": 84480017,
-  "notas": "Lo que se imprime directo sale siempre por la impresora elegida en Configuración",
-  "firma": "XdwMi74ytYu6oHIlEJTlGTWNa9VH7T5KfiMWC82qMq181M1OxeCybmMRW1tf9OGnt4o0h1rBpAklj8lrweesBQ=="
+  "version": "3.53.0",
+  "fecha": "2026-12-28",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.53.0/RotiSoft_Setup_v3.53.0.exe",
+  "sha256": "91fde1c832dd4cbffd24bdd9c071ae06ebe57fd378bdfa7cbbe27216fb025a3e",
+  "tamano": 84497357,
+  "notas": "«Puede ver Informes» y «Puede ver datos financieros» se cumplen en todo el sistema, y restaurar una copia de seguridad la revisa antes de tocar nada",
+  "firma": "Vt4ZgnAEjU6ix9cSi2psODUfoRBE7rh3wBjrOH5cE/kasyvv+6DgcLFdKVWfB5qMa1JcHQnf0wFJK0jb+evfAA=="
 }
