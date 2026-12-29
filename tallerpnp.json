@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.14.0",
+  "version": "1.15.0",
   "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.14.0/TallerPnP_Setup_v1.14.0.exe",
-  "sha256": "b9fc56a68d1cdc1533fee41f079b62b9dbaa544e255ffa0594fb21f285ce3e2b",
-  "tamano": 34025440,
-  "notas": "Los permisos y las bajas de usuarios valen enseguida. Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo. Además, mejoras de seguridad",
-  "firma": "mVPhqpXhKnxHh/i96+qgj7HqF4Oc0eAC8vMXwxgw3P96mQGrG4dILnNZ0vqHdBuKHKCPZHzeKOpZFTvklczBDg=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.15.0/TallerPnP_Setup_v1.15.0.exe",
+  "sha256": "2a735339dd3310d657a47c60af6a090f076247f7d4545e02d1c8f07df3cbce79",
+  "tamano": 34059224,
+  "notas": "La misma orden abierta en dos PC no pierde cambios, y el modo oscuro se lee bien; además, mejoras de seguridad",
+  "firma": "Z82rzVuv2T7XRZ4nGTHOxcKueRiOeeSPT02uKm9YopZK6RMkhoRvo6+RNp5LSLXvRopkEi9j7d4p5zz7aJpNDA=="
 }
