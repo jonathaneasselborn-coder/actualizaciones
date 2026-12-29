@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.48.1",
+  "version": "3.49.0",
   "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.48.1/SuperSoftPnP_Setup_v3.48.1.exe",
-  "sha256": "9138d31e80c6ca83c8ac5d622c889351741d7376fb9af8eb5e474a4a64c50dda",
-  "tamano": 67736119,
-  "notas": "Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo; además, mejoras de seguridad y en las actualizaciones",
-  "firma": "pVc3wj7afJ7glMc8p6npF9qM7PneUSQjNk9FnisxoACxIWiscn/PdfLG5QUd/xnoVbNyb+/iZe++e8ty7+tjDQ=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.49.0/SuperSoftPnP_Setup_v3.49.0.exe",
+  "sha256": "240cd2b26178de09f3a31c7de410f0127a7c386349004488e898fdfdc84b8146",
+  "tamano": 67773789,
+  "notas": "Los permisos y las bajas de usuarios valen enseguida. Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo. Además, mejoras de seguridad",
+  "firma": "jjuRLjZ7e3oFgzackFlYA3Tr3fuT5t++b2zqRRegkFY8CGUwpdzIk6JvE2XCkp/kuPFf0GN4f8g2gxzRvqJuDQ=="
 }
