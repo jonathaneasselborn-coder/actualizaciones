@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.49.0",
+  "version": "3.50.0",
   "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.49.0/SuperSoftPnP_Setup_v3.49.0.exe",
-  "sha256": "240cd2b26178de09f3a31c7de410f0127a7c386349004488e898fdfdc84b8146",
-  "tamano": 67773789,
-  "notas": "Los permisos y las bajas de usuarios valen enseguida. Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo. Además, mejoras de seguridad",
-  "firma": "jjuRLjZ7e3oFgzackFlYA3Tr3fuT5t++b2zqRRegkFY8CGUwpdzIk6JvE2XCkp/kuPFf0GN4f8g2gxzRvqJuDQ=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.50.0/SuperSoftPnP_Setup_v3.50.0.exe",
+  "sha256": "baeb67f2d260e3e0d83ac072371bf7c397dcea3562cdc2a3434fd521a7cee545",
+  "tamano": 67811874,
+  "notas": "Un cliente nuevo ya no recibe las ventas de uno borrado, y el modo oscuro se lee bien; además, mejoras de seguridad",
+  "firma": "bX4eEjrN2LypZaVcywkIcLzSfqK1F3s1eh+F+fiEjjePtRH5h/bxOcOatTttjFp50X7mdhuJE8WJoBFmQgHxAw=="
 }
