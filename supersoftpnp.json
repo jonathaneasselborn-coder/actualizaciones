@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.50.0",
+  "version": "3.51.0",
   "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.50.0/SuperSoftPnP_Setup_v3.50.0.exe",
-  "sha256": "baeb67f2d260e3e0d83ac072371bf7c397dcea3562cdc2a3434fd521a7cee545",
-  "tamano": 67811874,
-  "notas": "Un cliente nuevo ya no recibe las ventas de uno borrado, y el modo oscuro se lee bien; además, mejoras de seguridad",
-  "firma": "bX4eEjrN2LypZaVcywkIcLzSfqK1F3s1eh+F+fiEjjePtRH5h/bxOcOatTttjFp50X7mdhuJE8WJoBFmQgHxAw=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.51.0/SuperSoftPnP_Setup_v3.51.0.exe",
+  "sha256": "1090617a3b32adf1a2ff8ca23ffeadbea941c6332b2390fd74fe7e5454f9246b",
+  "tamano": 67824616,
+  "notas": "La factura sale con todos los datos que pide ARCA: cargá una vez tu número de Ingresos Brutos y el inicio de actividades en Configuración, pestaña Facturación",
+  "firma": "t+b6sWI87vV/o6naNV36aP9fclAtT65VfqBvDyfLVUAfn668ptHXG+OerLJNAy8tYbyTK3GJYwOfVTNSeG11Cg=="
 }
