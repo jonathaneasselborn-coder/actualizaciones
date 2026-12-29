@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.69.1",
+  "version": "1.70.0",
   "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.69.1/ServiPnP_Setup_v1.69.1.exe",
-  "sha256": "c22e1ab0849b3a53f654a15804f1119716c428fd1608c965eaacd332c4603bc5",
-  "tamano": 34299083,
-  "notas": "Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo; además, mejoras de seguridad y en las actualizaciones",
-  "firma": "lUDWEP0GMXw+V84AibdwoJk7RtEZimmZKSTX1jjBJXFmduY2a4H9vAbUgzuDCiCoTfMbEnD0+CXPabqjusXyBA=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.70.0/ServiPnP_Setup_v1.70.0.exe",
+  "sha256": "a0140e5c961345bd0c9b3dbd9d2a34d67065a661ba3318a2e52995f0dffdaca8",
+  "tamano": 34319846,
+  "notas": "Los permisos y las bajas de usuarios valen enseguida. Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo. Además, mejoras de seguridad",
+  "firma": "Eth5dt+OyC7Y4Dl5lb0XhTZRzuXpp9pwwy8w0IhgtHdo2iFcVJpiMlnWbtrsjT0P3LUMZUKk1R/G/GruzYw2BQ=="
 }
