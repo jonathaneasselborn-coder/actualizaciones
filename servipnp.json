@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.68.0",
-  "fecha": "2026-12-28",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.68.0/ServiPnP_Setup_v1.68.0.exe",
-  "sha256": "7a903c8eaae82fd47a45281144a432a95e49c2b463de06c12998e428672a0794",
-  "tamano": 38806221,
-  "notas": "Con varias PC vendiendo y cobrando a la vez, el stock y los saldos dan siempre justo",
-  "firma": "LU438lIh2CFzVBivcWzPbLyKSm/W0Wl6Y1PzkCPlw+ElUmOtkIXk4IdSz5UcurhHhqnLO4q3f1/Gsog5bFumAA=="
+  "version": "1.69.1",
+  "fecha": "2026-12-29",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.69.1/ServiPnP_Setup_v1.69.1.exe",
+  "sha256": "c22e1ab0849b3a53f654a15804f1119716c428fd1608c965eaacd332c4603bc5",
+  "tamano": 34299083,
+  "notas": "Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo; además, mejoras de seguridad y en las actualizaciones",
+  "firma": "lUDWEP0GMXw+V84AibdwoJk7RtEZimmZKSTX1jjBJXFmduY2a4H9vAbUgzuDCiCoTfMbEnD0+CXPabqjusXyBA=="
 }
