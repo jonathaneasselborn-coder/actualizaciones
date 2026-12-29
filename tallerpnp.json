@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.15.0",
+  "version": "1.16.0",
   "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.15.0/TallerPnP_Setup_v1.15.0.exe",
-  "sha256": "2a735339dd3310d657a47c60af6a090f076247f7d4545e02d1c8f07df3cbce79",
-  "tamano": 34059224,
-  "notas": "La misma orden abierta en dos PC no pierde cambios, y el modo oscuro se lee bien; además, mejoras de seguridad",
-  "firma": "Z82rzVuv2T7XRZ4nGTHOxcKueRiOeeSPT02uKm9YopZK6RMkhoRvo6+RNp5LSLXvRopkEi9j7d4p5zz7aJpNDA=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.16.0/TallerPnP_Setup_v1.16.0.exe",
+  "sha256": "8b5fed0a96c29806112c9b62ef082d1ba6ca9bc307bc580895b4f8d5941cae47",
+  "tamano": 34071888,
+  "notas": "La factura sale con todos los datos que pide ARCA: cargá una vez tu número de Ingresos Brutos y el inicio de actividades en Configuración, pestaña Facturación. Además, se puede cancelar un repuesto encargado",
+  "firma": "ujSxoZyod6WIsjEmorW/19VStVh0pwT3DC9DG8P11XwX07Ud3Gry7VI/OZiF/birVURjAjDaCDR/qSuuHBShDA=="
 }
