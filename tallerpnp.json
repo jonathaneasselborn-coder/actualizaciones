@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.12.0",
-  "fecha": "2026-12-28",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.12.0/TallerPnP_Setup_v1.12.0.exe",
-  "sha256": "264c4ea70e1322b35f3ee4209dc6126d5fbe589c44db2c12852313d7881f4c55",
-  "tamano": 38517533,
-  "notas": "Con varias PC vendiendo y cobrando a la vez, el stock y los saldos dan siempre justo",
-  "firma": "Fm2pTTjQNDQqPXCS1NR5ep6w+c+uEFLc4Iaqx5Ufv0SqQudfLqILwWA0uqPi8SQJ3swS/OjIVej1TCmXqiNfAA=="
+  "version": "1.13.1",
+  "fecha": "2026-12-29",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.13.1/TallerPnP_Setup_v1.13.1.exe",
+  "sha256": "71d5f5648a59e6b1a9a216d93c7c0bb796895c46a02a6f3a2d7d257f1300e0c7",
+  "tamano": 34016229,
+  "notas": "Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo; además, mejoras de seguridad y en las actualizaciones",
+  "firma": "/Zh1AkdPCBYbAm68dNgvNm6VI1ZPGy0lN2WEb0DxMgNXHVmbnohXWdLNPZOVH1aXcaBZVdmvQa5Mx7PekNrLDA=="
 }
