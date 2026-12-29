@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.42.0",
+  "version": "3.43.0",
   "fecha": "2026-12-28",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.42.0/SoftPnP_Setup_v3.42.0.exe",
-  "sha256": "c17352fee26dff4140cce39a3158ad524a66ed29e8059c1d36984346adae105c",
-  "tamano": 66681908,
-  "notas": "Con varias cajas vendiendo a la vez, el stock y los saldos dan siempre justo",
-  "firma": "Sghod8SmRF7e7O40K94yd7uLVe/UTjPS+H33MtZplObQ9vAR0+/vpm15czanzrHkpqUTcMOaHmOCBDiM+dp7Aw=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.43.0/SoftPnP_Setup_v3.43.0.exe",
+  "sha256": "9fc01c89635dd11f6d2afeee1dcc72796799c15d0a2d647e7d46d91ddf097ac8",
+  "tamano": 67490600,
+  "notas": "Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo; además, mejoras de seguridad",
+  "firma": "GyhOFkJ2Acx+JePi49R+t6jIjYTxViEPA795ITDQLqJI3VJJ9avq+TTktn84mqKohE5CR812lUSS1pcazsNRCQ=="
 }
