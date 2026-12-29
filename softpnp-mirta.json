@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.45.0",
+  "version": "3.46.0",
   "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.45.0/SoftPnP_Setup_v3.45.0.exe",
-  "sha256": "8acb0f61a05a2f571a0e1cdb194c7594bde36dfbd5a65aa8f8e3c331c65fc605",
-  "tamano": 67565236,
-  "notas": "Un cliente nuevo ya no recibe las ventas de uno borrado, y el modo oscuro se lee bien; además, mejoras de seguridad",
-  "firma": "AFof1bTN01aN92psBGLVP1m/VdNWlXeKWq+e3BVpA1Gz1dG3ZVcyoyyDpKhxF1sbnqBpYLk+80r/S4dkoXLLAA=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.46.0/SoftPnP_Setup_v3.46.0.exe",
+  "sha256": "6b8106cfcd46ea9a27a5c73351b638447d8889a571c28d53e9c191db70524a5d",
+  "tamano": 67575807,
+  "notas": "La factura sale con todos los datos que pide ARCA: cargá una vez tu número de Ingresos Brutos y el inicio de actividades en Configuración, pestaña Facturación",
+  "firma": "EW+kWedjeXLDDrl+1cK8+J1Mr6UG7Kehrac9JbgZq7SCSTGxjnJTbTdf+cOpZr5zcMDm21INybSCxtZYGl+7Dw=="
 }
