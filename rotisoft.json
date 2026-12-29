@@ -1,10 +1,10 @@
 {
   "canal": "rotisoft",
-  "version": "3.56.0",
+  "version": "3.57.0",
   "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.56.0/RotiSoft_Setup_v3.56.0.exe",
-  "sha256": "36c17829b77a2224cb5f8f93222c15653fc2f2df6ca31146463fd2a33592ebf1",
-  "tamano": 70730498,
-  "notas": "Los permisos y las bajas de usuarios valen enseguida. Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo. Además, mejoras de seguridad",
-  "firma": "a/WjmEOo77XYHKwe8d0ZgYzX8A6f/mcuzkgwhqK0+nrLXrj88pz8E0fxzx/EeawO0FmOJjqqxIkq//NTebkIDw=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.57.0/RotiSoft_Setup_v3.57.0.exe",
+  "sha256": "8c9c4e0926cdddb264bcdfcff80e7580ae7e2dd938ed92860f1709f08fe85a16",
+  "tamano": 70781294,
+  "notas": "Un cliente nuevo ya no recibe las ventas de uno borrado, y el modo oscuro se lee bien; además, mejoras de seguridad",
+  "firma": "v6xorr5NPByfOCHchlz6Yvy651eiNHrAMxOXdDSsolpwynZu7p1PsXpC578XJuFFjMzUCZy0LQZsCqaMNB83Ag=="
 }
