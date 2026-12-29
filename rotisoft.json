@@ -1,10 +1,10 @@
 {
   "canal": "rotisoft",
-  "version": "3.55.1",
+  "version": "3.56.0",
   "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.55.1/RotiSoft_Setup_v3.55.1.exe",
-  "sha256": "157c1fccc1e4af47eda35d3bb4bfe37afe40d201961fbb0abbdb4942da441303",
-  "tamano": 70701806,
-  "notas": "Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo; además, mejoras de seguridad y en las actualizaciones",
-  "firma": "CwJ9O10zckYxfPeaQeAJ1qY6Izm3x2c821aQ246/4whOV0jT2eV0xnfCm92tXGWeUBzQQtKADt0JZ0gwfCc+Ag=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.56.0/RotiSoft_Setup_v3.56.0.exe",
+  "sha256": "36c17829b77a2224cb5f8f93222c15653fc2f2df6ca31146463fd2a33592ebf1",
+  "tamano": 70730498,
+  "notas": "Los permisos y las bajas de usuarios valen enseguida. Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo. Además, mejoras de seguridad",
+  "firma": "a/WjmEOo77XYHKwe8d0ZgYzX8A6f/mcuzkgwhqK0+nrLXrj88pz8E0fxzx/EeawO0FmOJjqqxIkq//NTebkIDw=="
 }
