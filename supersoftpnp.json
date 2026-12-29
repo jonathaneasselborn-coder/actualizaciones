@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.47.0",
-  "fecha": "2026-12-28",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.47.0/SuperSoftPnP_Setup_v3.47.0.exe",
-  "sha256": "0baeac64e6bfa99d674abc2b630e0136032aae79960a24839e039c7a928ea138",
-  "tamano": 81516737,
-  "notas": "Con varias cajas vendiendo a la vez, el stock y los saldos dan siempre justo",
-  "firma": "8Wpk+BzngbCRrHbGcaR9E2Hjxejqv7Sq803G22XXrXclNB280ixoM1Zj1vF6sLpszqmQDRvfhSFb0G4/M9odDg=="
+  "version": "3.48.1",
+  "fecha": "2026-12-29",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.48.1/SuperSoftPnP_Setup_v3.48.1.exe",
+  "sha256": "9138d31e80c6ca83c8ac5d622c889351741d7376fb9af8eb5e474a4a64c50dda",
+  "tamano": 67736119,
+  "notas": "Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo; además, mejoras de seguridad y en las actualizaciones",
+  "firma": "pVc3wj7afJ7glMc8p6npF9qM7PneUSQjNk9FnisxoACxIWiscn/PdfLG5QUd/xnoVbNyb+/iZe++e8ty7+tjDQ=="
 }
