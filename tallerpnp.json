@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.13.1",
+  "version": "1.14.0",
   "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.13.1/TallerPnP_Setup_v1.13.1.exe",
-  "sha256": "71d5f5648a59e6b1a9a216d93c7c0bb796895c46a02a6f3a2d7d257f1300e0c7",
-  "tamano": 34016229,
-  "notas": "Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo; además, mejoras de seguridad y en las actualizaciones",
-  "firma": "/Zh1AkdPCBYbAm68dNgvNm6VI1ZPGy0lN2WEb0DxMgNXHVmbnohXWdLNPZOVH1aXcaBZVdmvQa5Mx7PekNrLDA=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.14.0/TallerPnP_Setup_v1.14.0.exe",
+  "sha256": "b9fc56a68d1cdc1533fee41f079b62b9dbaa544e255ffa0594fb21f285ce3e2b",
+  "tamano": 34025440,
+  "notas": "Los permisos y las bajas de usuarios valen enseguida. Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo. Además, mejoras de seguridad",
+  "firma": "mVPhqpXhKnxHh/i96+qgj7HqF4Oc0eAC8vMXwxgw3P96mQGrG4dILnNZ0vqHdBuKHKCPZHzeKOpZFTvklczBDg=="
 }
