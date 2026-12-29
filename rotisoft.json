@@ -1,10 +1,10 @@
 {
   "canal": "rotisoft",
-  "version": "3.55.0",
+  "version": "3.54.0",
   "fecha": "2026-12-28",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.55.0/RotiSoft_Setup_v3.55.0.exe",
-  "sha256": "8b55a5c6a2cc61c825db35dc1f0d868d695eb68b600f4259ebe783cd45b8c0e9",
-  "tamano": 70698893,
-  "notas": "Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo; además, mejoras de seguridad",
-  "firma": "1r1QBsi8N2+lYgOOhZFsHXbm25bxKN/BdD7GNLnnGpPkHK/7/O02UbMhJdqRIxmJVzHdUg1kqo5zOio3P+q6CQ=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.54.0/RotiSoft_Setup_v3.54.0.exe",
+  "sha256": "e30ddd85573f1179c13cc7411bf5c5964357d9e97ec3299a66af9800c9d8397c",
+  "tamano": 84511385,
+  "notas": "Con varias cajas y mozos a la vez, el stock y los saldos dan justo, y una mesa se cobra una sola vez",
+  "firma": "n4CSvKKcSwQzydaQIpPoo5iXbIHqV9h0huarcMFUGfev3FYpmYULUn66BnoZt5/9s6D9LQ3bjP7XxBUIEpE2DQ=="
 }
