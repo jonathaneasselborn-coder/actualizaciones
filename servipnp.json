@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.71.0",
+  "version": "1.72.0",
   "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.71.0/ServiPnP_Setup_v1.71.0.exe",
-  "sha256": "4421746c00522cc5908849aa63444cacc0ffb1ba912c453d88eb3f40af37f877",
-  "tamano": 34346835,
-  "notas": "La misma orden abierta en dos PC no pierde cambios, y el modo oscuro se lee bien; además, mejoras de seguridad",
-  "firma": "wJStXDgDbdrXBeTSEUIqajdhs/5EYDjzDCivJPmHZmvqgOOHRY1jlafyRLPBIpoj86+HQPyMfyxbJ2ORfoXUCQ=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.72.0/ServiPnP_Setup_v1.72.0.exe",
+  "sha256": "521fb2704e44ef54071418eb7a86b5067241eeb409c36338e78bbcc7be0f6266",
+  "tamano": 34360382,
+  "notas": "La factura sale con todos los datos que pide ARCA: cargá una vez tu número de Ingresos Brutos y el inicio de actividades en Configuración, pestaña Facturación. Además, la factura de un abono puede salir a nombre de quien pagó, y se puede cancelar un repuesto encargado",
+  "firma": "c40DJQY5NDCsr4lNNvZyR64c6ezBL7Kd0p2hU/CRPFaj5KONYqyylIg0FKln3OS8Q8NwUVMYFCaezmlxMOTzBw=="
 }
