@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.44.0",
+  "version": "3.45.0",
   "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.44.0/SoftPnP_Setup_v3.44.0.exe",
-  "sha256": "08bd73b8b0d5528555b8eee2f0f8c2d389780f84d3c65155716d655b38163b56",
-  "tamano": 67523446,
-  "notas": "Los permisos y las bajas de usuarios valen enseguida. Si ARCA no responde se avisa enseguida, y nunca salen dos facturas de lo mismo. Además, mejoras de seguridad",
-  "firma": "5yBWK3gWsszmlH3HRbKwI8o6K4Zt8a4UgpcxGQ9UIHPi+6vSM1oEg9582+kmt05V0bSCppb83wzDHRpxYnFHDg=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.45.0/SoftPnP_Setup_v3.45.0.exe",
+  "sha256": "8acb0f61a05a2f571a0e1cdb194c7594bde36dfbd5a65aa8f8e3c331c65fc605",
+  "tamano": 67565236,
+  "notas": "Un cliente nuevo ya no recibe las ventas de uno borrado, y el modo oscuro se lee bien; además, mejoras de seguridad",
+  "firma": "AFof1bTN01aN92psBGLVP1m/VdNWlXeKWq+e3BVpA1Gz1dG3ZVcyoyyDpKhxF1sbnqBpYLk+80r/S4dkoXLLAA=="
 }
