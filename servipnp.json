@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.72.0",
-  "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.72.0/ServiPnP_Setup_v1.72.0.exe",
-  "sha256": "521fb2704e44ef54071418eb7a86b5067241eeb409c36338e78bbcc7be0f6266",
-  "tamano": 34360382,
-  "notas": "La factura sale con todos los datos que pide ARCA: cargá una vez tu número de Ingresos Brutos y el inicio de actividades en Configuración, pestaña Facturación. Además, la factura de un abono puede salir a nombre de quien pagó, y se puede cancelar un repuesto encargado",
-  "firma": "c40DJQY5NDCsr4lNNvZyR64c6ezBL7Kd0p2hU/CRPFaj5KONYqyylIg0FKln3OS8Q8NwUVMYFCaezmlxMOTzBw=="
+  "version": "1.73.0",
+  "fecha": "2026-12-30",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.73.0/ServiPnP_Setup_v1.73.0.exe",
+  "sha256": "e3b5c8db39de78840093abe81b4ec563bdf775682d7684f2bfaf581f6bb88ce3",
+  "tamano": 34362512,
+  "notas": "Al buscar en ARCA un cliente con la constancia bloqueada, se explica por qué y se elige su condición frente al IVA con un botón; el apellido y el nombre quedan separados. Tocá «Probar conexión» en Configuración, pestaña Facturación: si falta habilitar algo para que traiga también el domicilio, explica cómo",
+  "firma": "5lqpUx9eFlcCpKSSB/Zn0apVxuUIMHpGlfOHgDI8/lafReIzO2HuIJyUsReKEBI3oCPFnwZVdmeTf1VnJS6eBA=="
 }
