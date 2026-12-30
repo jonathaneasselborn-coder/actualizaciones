@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.46.0",
-  "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.46.0/SoftPnP_Setup_v3.46.0.exe",
-  "sha256": "6b8106cfcd46ea9a27a5c73351b638447d8889a571c28d53e9c191db70524a5d",
-  "tamano": 67575807,
-  "notas": "La factura sale con todos los datos que pide ARCA: cargá una vez tu número de Ingresos Brutos y el inicio de actividades en Configuración, pestaña Facturación",
-  "firma": "EW+kWedjeXLDDrl+1cK8+J1Mr6UG7Kehrac9JbgZq7SCSTGxjnJTbTdf+cOpZr5zcMDm21INybSCxtZYGl+7Dw=="
+  "version": "3.47.0",
+  "fecha": "2026-12-30",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.47.0/SoftPnP_Setup_v3.47.0.exe",
+  "sha256": "d4fe285d35f7ba1d60e8203acbfbf4de175892a96ecb366dc919078ff291edfb",
+  "tamano": 67583042,
+  "notas": "Al buscar en ARCA un cliente con la constancia bloqueada, se explica por qué y se elige su condición frente al IVA con un botón. Tocá «Probar conexión» en Configuración, pestaña Facturación: si falta habilitar algo para que traiga también el domicilio, explica cómo",
+  "firma": "6gb3TUlCfOUYdBIHMFLUBovhqx1SsRuTdZNEYQRxHyflSMVziPc6ynJplhlG/7SP1WFI2TX4Zq5u24PwsgCZCQ=="
 }
