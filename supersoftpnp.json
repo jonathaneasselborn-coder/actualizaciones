@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.52.0",
+  "version": "3.53.0",
   "fecha": "2026-12-30",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.52.0/SuperSoftPnP_Setup_v3.52.0.exe",
-  "sha256": "13eef4fdbe31b38ae9a0ca5f953e16e1f3cf970f936e350388e112fb7f45285e",
-  "tamano": 67841787,
-  "notas": "Al buscar en ARCA un cliente con la constancia bloqueada, se explica por qué y se elige su condición frente al IVA con un botón. Tocá «Probar conexión» en Configuración, pestaña Facturación: si falta habilitar algo para que traiga también el domicilio, explica cómo",
-  "firma": "vvs45AsoH/LmjsUGSWn9jShJPRUCjH4AeJNcaA7AMOjBJ+ttS+IicTRxE5ff/d/KxS1OA5X2R4dC9XF8/ycTDg=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.53.0/SuperSoftPnP_Setup_v3.53.0.exe",
+  "sha256": "6246020a794f6727c0e11c117c49c8d414093067065360f233befe50d4693215",
+  "tamano": 67844224,
+  "notas": "Si ARCA no contestó la factura de una venta, antes de eliminarla se le pregunta si la autorizó, así no queda una factura sin su venta. Y el Excel de Comprobantes y de Notas se abre en la PC donde lo pedís, también en un puesto de trabajo",
+  "firma": "Rfp+k5gulyrEWNK/RJUbM/9ovaItKJB0yQTxvalr9sKr6+dbR9M524lX4GC5ZlFwZkUZyyszBbfVXUgIZ98WDA=="
 }
