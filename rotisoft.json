@@ -1,10 +1,10 @@
 {
   "canal": "rotisoft",
-  "version": "3.60.0",
+  "version": "3.60.1",
   "fecha": "2026-12-30",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.60.0/RotiSoft_Setup_v3.60.0.exe",
-  "sha256": "95d7547943a14abf95f0182f303425dcdf215346b802e83b5340f65b3911eb30",
-  "tamano": 70811312,
-  "notas": "Si ARCA no contestó la factura de una venta, antes de eliminarla, o de rechazar o desechar su pedido, se le pregunta si la autorizó, así no queda una factura sin su venta. Y el Excel de Comprobantes y de Notas se abre en la PC donde lo pedís, también en un puesto de trabajo",
-  "firma": "l8mN1BwTXQ3jTyTjQLGYZjZNeoz9JHM4Zb2DjK/7wp78VnqKEZsmceCIGHXogHToekGFaN3H8k4BGgfY3Aw/Aw=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.60.1/RotiSoft_Setup_v3.60.1.exe",
+  "sha256": "de1960807183d4916fed4fbca9c9b6b71055920b2f1b609f2e0a8312f05a4a3c",
+  "tamano": 70815087,
+  "notas": "El logo de tu negocio y los comprobantes de los proveedores ahora quedan guardados: si habías cargado el logo y no aparecía, volvé a cargarlo en Configuración. Y el manual está al día, con los pasos de ARCA corregidos",
+  "firma": "VrVM2o5iEXSj6nZDOCqEUxnqFXS0Qn8vnooedsk49gGShOwzqIR8WypWYmOgZ8G3lFpU9E0rCawTyH1jZUi4DA=="
 }
