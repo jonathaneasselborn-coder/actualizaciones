@@ -1,10 +1,10 @@
 {
   "canal": "rotisoft",
-  "version": "3.59.0",
+  "version": "3.60.0",
   "fecha": "2026-12-30",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.59.0/RotiSoft_Setup_v3.59.0.exe",
-  "sha256": "c33a2bfa31667464702608251d62b1f3fdca4cc4e191fc989b5160941e3ea6e8",
-  "tamano": 70801114,
-  "notas": "Al buscar en ARCA un cliente con la constancia bloqueada, se explica por qué y se elige su condición frente al IVA con un botón; el apellido y el nombre quedan separados. Tocá «Probar conexión» en Configuración, pestaña Facturación: si falta habilitar algo para que traiga también el domicilio, explica cómo",
-  "firma": "N90f5mgROTnsXF2NAWnRAf2b4qwM5LiQrRw5dJKkpxFz7mD5w1xvIg/ZBzBe+iJBcrYBbonrYvap85+mmzRJDw=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.60.0/RotiSoft_Setup_v3.60.0.exe",
+  "sha256": "95d7547943a14abf95f0182f303425dcdf215346b802e83b5340f65b3911eb30",
+  "tamano": 70811312,
+  "notas": "Si ARCA no contestó la factura de una venta, antes de eliminarla, o de rechazar o desechar su pedido, se le pregunta si la autorizó, así no queda una factura sin su venta. Y el Excel de Comprobantes y de Notas se abre en la PC donde lo pedís, también en un puesto de trabajo",
+  "firma": "l8mN1BwTXQ3jTyTjQLGYZjZNeoz9JHM4Zb2DjK/7wp78VnqKEZsmceCIGHXogHToekGFaN3H8k4BGgfY3Aw/Aw=="
 }
