@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.48.0",
+  "version": "3.48.1",
   "fecha": "2026-12-30",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.48.0/SoftPnP_Setup_v3.48.0.exe",
-  "sha256": "23956b0435079141bebdfed16062d3038baba4beb3d6fd47c676b43a88bb362a",
-  "tamano": 67597562,
-  "notas": "Si ARCA no contestó la factura de una venta, antes de eliminarla se le pregunta si la autorizó, así no queda una factura sin su venta. Y el Excel de Comprobantes y de Notas se abre en la PC donde lo pedís, también en un puesto de trabajo",
-  "firma": "aUdqMVAndNzHLr04IhxeoLvOH+4S87P3gFtyJBHlyoEYHMes4ddSXeEXVi9pcI3xF0w5wn7yfm+JeMVHYq+FCw=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.48.1/SoftPnP_Setup_v3.48.1.exe",
+  "sha256": "edfb5764332cf644aa9e0ea86729f7d415286ada3bc7062ab11e20168d25b433",
+  "tamano": 67598398,
+  "notas": "El manual está al día: cómo se actualiza el sistema, qué hacer si te olvidás la contraseña, los atajos de la venta y qué punto de venta hay que crear en ARCA para facturar",
+  "firma": "DmD2fpTKlwsIWEwSAcpZScUjdYyYVmIqig+VNpGQvWttn9/djIqNV8OwrgiCfLng5DkyQAkqJ4t6uTHoqGnJDQ=="
 }
