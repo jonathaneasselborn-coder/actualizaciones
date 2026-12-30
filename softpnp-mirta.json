@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.47.0",
+  "version": "3.48.0",
   "fecha": "2026-12-30",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.47.0/SoftPnP_Setup_v3.47.0.exe",
-  "sha256": "d4fe285d35f7ba1d60e8203acbfbf4de175892a96ecb366dc919078ff291edfb",
-  "tamano": 67583042,
-  "notas": "Al buscar en ARCA un cliente con la constancia bloqueada, se explica por qué y se elige su condición frente al IVA con un botón. Tocá «Probar conexión» en Configuración, pestaña Facturación: si falta habilitar algo para que traiga también el domicilio, explica cómo",
-  "firma": "6gb3TUlCfOUYdBIHMFLUBovhqx1SsRuTdZNEYQRxHyflSMVziPc6ynJplhlG/7SP1WFI2TX4Zq5u24PwsgCZCQ=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.48.0/SoftPnP_Setup_v3.48.0.exe",
+  "sha256": "23956b0435079141bebdfed16062d3038baba4beb3d6fd47c676b43a88bb362a",
+  "tamano": 67597562,
+  "notas": "Si ARCA no contestó la factura de una venta, antes de eliminarla se le pregunta si la autorizó, así no queda una factura sin su venta. Y el Excel de Comprobantes y de Notas se abre en la PC donde lo pedís, también en un puesto de trabajo",
+  "firma": "aUdqMVAndNzHLr04IhxeoLvOH+4S87P3gFtyJBHlyoEYHMes4ddSXeEXVi9pcI3xF0w5wn7yfm+JeMVHYq+FCw=="
 }
