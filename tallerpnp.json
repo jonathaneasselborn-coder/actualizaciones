@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.17.0",
+  "version": "1.18.0",
   "fecha": "2026-12-30",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.17.0/TallerPnP_Setup_v1.17.0.exe",
-  "sha256": "062c5fd9f78934944541f0a687f629a94bde46ad9f09c08a75947d519000baa3",
-  "tamano": 34077514,
-  "notas": "Al buscar en ARCA un cliente con la constancia bloqueada, se explica por qué y se elige su condición frente al IVA con un botón; el apellido y el nombre quedan separados. Tocá «Probar conexión» en Configuración, pestaña Facturación: si falta habilitar algo para que traiga también el domicilio, explica cómo",
-  "firma": "uIbW59DHUya+oAfT68LojlGJl21Py5dQAyRyBXsxc4rmCPzd/WcU4Bs3rLP8FsGZ+mWTWKEqQqvNJP5p6JoTAg=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.18.0/TallerPnP_Setup_v1.18.0.exe",
+  "sha256": "45ddc6a79cb53474d0029b6afb516b7ba1574a253bbfd75315a601ab2cdd4dc6",
+  "tamano": 34082543,
+  "notas": "Un contrato de cuotas con cobros facturados se puede eliminar después de hacer sus notas de crédito. Si ARCA no contestó una factura, antes de eliminar la venta, la orden o el cobro se le pregunta si la autorizó. Y el Excel de Comprobantes y de Notas se abre en la PC donde lo pedís",
+  "firma": "T72tjsTfPb6txPqXRHBAhevPUPuJWHq2mSoSGyYC5IQlevNhOOjtFNK450w1Eh45zMu1BZkZVHFIbEfneMbsBQ=="
 }
