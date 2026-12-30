@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.51.0",
-  "fecha": "2026-12-29",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.51.0/SuperSoftPnP_Setup_v3.51.0.exe",
-  "sha256": "1090617a3b32adf1a2ff8ca23ffeadbea941c6332b2390fd74fe7e5454f9246b",
-  "tamano": 67824616,
-  "notas": "La factura sale con todos los datos que pide ARCA: cargá una vez tu número de Ingresos Brutos y el inicio de actividades en Configuración, pestaña Facturación",
-  "firma": "t+b6sWI87vV/o6naNV36aP9fclAtT65VfqBvDyfLVUAfn668ptHXG+OerLJNAy8tYbyTK3GJYwOfVTNSeG11Cg=="
+  "version": "3.52.0",
+  "fecha": "2026-12-30",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.52.0/SuperSoftPnP_Setup_v3.52.0.exe",
+  "sha256": "13eef4fdbe31b38ae9a0ca5f953e16e1f3cf970f936e350388e112fb7f45285e",
+  "tamano": 67841787,
+  "notas": "Al buscar en ARCA un cliente con la constancia bloqueada, se explica por qué y se elige su condición frente al IVA con un botón. Tocá «Probar conexión» en Configuración, pestaña Facturación: si falta habilitar algo para que traiga también el domicilio, explica cómo",
+  "firma": "vvs45AsoH/LmjsUGSWn9jShJPRUCjH4AeJNcaA7AMOjBJ+ttS+IicTRxE5ff/d/KxS1OA5X2R4dC9XF8/ycTDg=="
 }
