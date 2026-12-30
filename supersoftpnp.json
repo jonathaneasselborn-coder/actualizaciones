@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.53.0",
+  "version": "3.53.1",
   "fecha": "2026-12-30",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.53.0/SuperSoftPnP_Setup_v3.53.0.exe",
-  "sha256": "6246020a794f6727c0e11c117c49c8d414093067065360f233befe50d4693215",
-  "tamano": 67844224,
-  "notas": "Si ARCA no contestó la factura de una venta, antes de eliminarla se le pregunta si la autorizó, así no queda una factura sin su venta. Y el Excel de Comprobantes y de Notas se abre en la PC donde lo pedís, también en un puesto de trabajo",
-  "firma": "Rfp+k5gulyrEWNK/RJUbM/9ovaItKJB0yQTxvalr9sKr6+dbR9M524lX4GC5ZlFwZkUZyyszBbfVXUgIZ98WDA=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.53.1/SuperSoftPnP_Setup_v3.53.1.exe",
+  "sha256": "3147f6c99935f99a338b8bed2580a969e9c45cfa66cb6ad820b984c33547e86d",
+  "tamano": 67842216,
+  "notas": "El logo de tu negocio y los comprobantes de los proveedores ahora quedan guardados: si habías cargado el logo y no aparecía, volvé a cargarlo en Configuración. Y el manual está al día, con los pasos de ARCA corregidos",
+  "firma": "PUqvAnKnbiyI16KejSexk676zic/GFC1a+lEK4FaRZR1Zs8SCZDN0eFemUYLjwFQy4FOcUhiLkvaa1iG4qDEDg=="
 }
