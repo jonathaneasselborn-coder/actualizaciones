@@ -1,10 +1,10 @@
 {
   "canal": "rotisoft",
-  "version": "3.60.1",
-  "fecha": "2026-12-30",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.60.1/RotiSoft_Setup_v3.60.1.exe",
-  "sha256": "de1960807183d4916fed4fbca9c9b6b71055920b2f1b609f2e0a8312f05a4a3c",
-  "tamano": 70815087,
-  "notas": "El logo de tu negocio y los comprobantes de los proveedores ahora quedan guardados: si habías cargado el logo y no aparecía, volvé a cargarlo en Configuración. Y el manual está al día, con los pasos de ARCA corregidos",
-  "firma": "VrVM2o5iEXSj6nZDOCqEUxnqFXS0Qn8vnooedsk49gGShOwzqIR8WypWYmOgZ8G3lFpU9E0rCawTyH1jZUi4DA=="
+  "version": "3.60.2",
+  "fecha": "2026-12-31",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.60.2/RotiSoft_Setup_v3.60.2.exe",
+  "sha256": "2f574ae1e9367988d0a39cd8741cc91dd40f25a48887cfff8a5930e73fa58925",
+  "tamano": 70806756,
+  "notas": "La prueba gratis de una instalación nueva es de 30 días. Si ya usás el sistema no cambia nada: tu licencia sigue igual, y si lo estás probando conservás tus 60 días",
+  "firma": "MOmVbys1KShJOnpBN7w43w1f+ti2+D9r4/AaP6fEXGWjN5cxoZwPqb7uJR6ralaPiaydf3A1RwzEdVQNh3vsDg=="
 }
