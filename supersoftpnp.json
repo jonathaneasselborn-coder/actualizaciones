@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.53.2",
+  "version": "3.54.0",
   "fecha": "2026-12-31",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.53.2/SuperSoftPnP_Setup_v3.53.2.exe",
-  "sha256": "6633ffc1b1fc6dd438badbdd5fd17b21f2fb656af4ef2a0bc874a92536586a7a",
-  "tamano": 67853006,
-  "notas": "La prueba gratis de una instalación nueva es de 30 días. Si ya usás el sistema no cambia nada: tu licencia sigue igual, y si lo estás probando conservás tus 60 días",
-  "firma": "lfZH5sJavv6s/cXAEsD00KbBTd97saimmxLDhjpgAmoK+mRO8GXj1mCsBLlKrICyn9T6xF1RAEeb1E6UGJ4EDw=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.54.0/SuperSoftPnP_Setup_v3.54.0.exe",
+  "sha256": "c3cc86f0d3216aabd06b5d4cfab9a8ede25dc40e7217a75d398ab9ba38199290",
+  "tamano": 67852339,
+  "notas": "La ficha del cliente y el estado de cuenta en PDF muestran cuánto debe de cada mes",
+  "firma": "iUJuwm9EKjBEZ7q7EHUezqm2+fW2pjCnCXMTx+M74fEX610RYMb7KlrS+iMTT9uYYoI/hB5qRp+cDF0GpewWAA=="
 }
