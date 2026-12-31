@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.18.0",
-  "fecha": "2026-12-30",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.18.0/TallerPnP_Setup_v1.18.0.exe",
-  "sha256": "45ddc6a79cb53474d0029b6afb516b7ba1574a253bbfd75315a601ab2cdd4dc6",
-  "tamano": 34082543,
-  "notas": "Un contrato de cuotas con cobros facturados se puede eliminar después de hacer sus notas de crédito. Si ARCA no contestó una factura, antes de eliminar la venta, la orden o el cobro se le pregunta si la autorizó. Y el Excel de Comprobantes y de Notas se abre en la PC donde lo pedís",
-  "firma": "T72tjsTfPb6txPqXRHBAhevPUPuJWHq2mSoSGyYC5IQlevNhOOjtFNK450w1Eh45zMu1BZkZVHFIbEfneMbsBQ=="
+  "version": "1.18.1",
+  "fecha": "2026-12-31",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.18.1/TallerPnP_Setup_v1.18.1.exe",
+  "sha256": "b04e5ca632cd36411022a6cc07cdcd1f0e29e39a3bcda4e8d67797d9ab473aba",
+  "tamano": 34087830,
+  "notas": "La prueba gratis pasa de 15 a 30 días, también si ya la habías empezado. Si tenés licencia no cambia nada",
+  "firma": "Kna2Nox7AoEw8UNaKPxwLSO1anv9Wnj5dCuNR925oS06iwxviv5k00iihPB6HsHpVVdT5MAWKFBn5yAldHNmAg=="
 }
