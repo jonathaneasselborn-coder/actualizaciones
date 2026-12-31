@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.48.1",
-  "fecha": "2026-12-30",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.48.1/SoftPnP_Setup_v3.48.1.exe",
-  "sha256": "edfb5764332cf644aa9e0ea86729f7d415286ada3bc7062ab11e20168d25b433",
-  "tamano": 67598398,
-  "notas": "El manual está al día: cómo se actualiza el sistema, qué hacer si te olvidás la contraseña, los atajos de la venta y qué punto de venta hay que crear en ARCA para facturar",
-  "firma": "DmD2fpTKlwsIWEwSAcpZScUjdYyYVmIqig+VNpGQvWttn9/djIqNV8OwrgiCfLng5DkyQAkqJ4t6uTHoqGnJDQ=="
+  "version": "3.48.2",
+  "fecha": "2026-12-31",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.48.2/SoftPnP_Setup_v3.48.2.exe",
+  "sha256": "dc94aa5393aed517b8de42ac0cf1d063e0a8e144d627fb7289065be3aaea9505",
+  "tamano": 67601033,
+  "notas": "La prueba gratis de una instalación nueva es de 30 días. Si ya usás el sistema no cambia nada: tu licencia sigue igual, y si lo estás probando conservás tus 60 días",
+  "firma": "yKEY1xS6HXAoOI/t/6excINJWsJr1Pc3dST5FFA/LHvFbg/mr+g3lWht6mNosnOsTWynTa8FkYoN9KIMTZ1aDA=="
 }
