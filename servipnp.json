@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.75.0",
+  "version": "1.75.1",
   "fecha": "2027-01-01",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.75.0/ServiPnP_Setup_v1.75.0.exe",
-  "sha256": "f8ae02f9a5640753a7d75261afb9ea882d82f23692ff06fb728a3af1c76f76ac",
-  "tamano": 34380046,
-  "notas": "Los artículos se buscan desde la primera tecla, la etiqueta con precio y las imágenes para WhatsApp de un Responsable Inscripto llevan el precio sin impuestos, y desde las 21 ya no se propone la fecha del día siguiente",
-  "firma": "GrZwJzk9lpFQHNhSyfAZMQF6SOC91TbfpFLjQN671kWK6/EnUC2V6TGVX4pdGxE/LvrmOrtR+7iP+YT3SP48BQ=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.75.1/ServiPnP_Setup_v1.75.1.exe",
+  "sha256": "aab977bfaeba0d77ac50b7104dd64bc5982c2d71a6c9fd4426e6d6316e1fe81c",
+  "tamano": 34383407,
+  "notas": "El código QR de las facturas y las notas se lee con el teléfono: salía deformado",
+  "firma": "UoZL+IyF+w4Ta3/1LLrwbiAgtp0p6ry5Zmpce2dKFOY6DyiU3/3hkZ0YkDxlJx54ZY2sUp5Da54S8VuF6a+XAg=="
 }
