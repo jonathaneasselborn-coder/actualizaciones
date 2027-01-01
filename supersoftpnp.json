@@ -1,10 +1,10 @@
 {
   "canal": "supersoftpnp",
-  "version": "3.54.0",
-  "fecha": "2026-12-31",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.54.0/SuperSoftPnP_Setup_v3.54.0.exe",
-  "sha256": "c3cc86f0d3216aabd06b5d4cfab9a8ede25dc40e7217a75d398ab9ba38199290",
-  "tamano": 67852339,
-  "notas": "La ficha del cliente y el estado de cuenta en PDF muestran cuánto debe de cada mes",
-  "firma": "iUJuwm9EKjBEZ7q7EHUezqm2+fW2pjCnCXMTx+M74fEX610RYMb7KlrS+iMTT9uYYoI/hB5qRp+cDF0GpewWAA=="
+  "version": "3.55.0",
+  "fecha": "2027-01-01",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/supersoftpnp-v3.55.0/SuperSoftPnP_Setup_v3.55.0.exe",
+  "sha256": "29bb1932b04543c52cb538fc9beabd9637d78fd3f44bfdbb4aae491bb5940778",
+  "tamano": 67887127,
+  "notas": "Los artículos se buscan desde la primera tecla, las etiquetas y el Catálogo de un Responsable Inscripto llevan el precio sin impuestos, y desde las 21 ya no se propone la fecha del día siguiente",
+  "firma": "kkvnnbZKOevwQSaTXkdZhQ+YDfxHddJ43aFa3R0oHZ9tjNTy7Zphy/0+jbu7OSE17SA0vjQuV+kmMFJ4wOvmDg=="
 }
