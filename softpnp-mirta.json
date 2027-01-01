@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.49.0",
-  "fecha": "2026-12-31",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.49.0/SoftPnP_Setup_v3.49.0.exe",
-  "sha256": "53a1021c010589083463edd2fe9f8ff8814c7332a60afc337b2ca8b16c60ce70",
-  "tamano": 67600623,
-  "notas": "La ficha del cliente y el estado de cuenta en PDF muestran cuánto debe de cada mes",
-  "firma": "5+Y4KgGZ5oy6U1dp8sxwidNahOWRk4SMtKlgnx598iL+f+GrRMw/GPGzH2FVOwcQqHN3Hd46lYGgWm9XqwJ1Ag=="
+  "version": "3.50.0",
+  "fecha": "2027-01-01",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.50.0/SoftPnP_Setup_v3.50.0.exe",
+  "sha256": "8576860356d8bb4704d5cdcd0a431578e0559e6a11d3301f58eea047b6f03b80",
+  "tamano": 67634241,
+  "notas": "Los artículos se buscan desde la primera tecla, las etiquetas y el Catálogo de un Responsable Inscripto llevan el precio sin impuestos, y desde las 21 ya no se propone la fecha del día siguiente",
+  "firma": "hNMTajYBRyP+BU1tUb+Ow/1CmOqeCTO8lzEZHO1t6tDM/GTszYr7SXoVAjhpMTxXB70t4tJbIxi/qZM3RJjJAw=="
 }
