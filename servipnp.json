@@ -1,10 +1,10 @@
 {
   "canal": "servipnp",
-  "version": "1.74.0",
-  "fecha": "2026-12-30",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.74.0/ServiPnP_Setup_v1.74.0.exe",
-  "sha256": "2ad5e8dc72d58817fb192e2c2d92ad7b6c94e6c68656253662b54e64901fd3cb",
-  "tamano": 34373208,
-  "notas": "Un cobro de abono facturado se puede anular, y un contrato de cuotas con cobros facturados se puede eliminar, después de hacer sus notas de crédito. Si ARCA no contestó una factura, antes de eliminar la venta, la orden o el cobro se le pregunta si la autorizó. Y el Excel de Comprobantes y de Notas se abre en la PC donde lo pedís",
-  "firma": "DrI4DeHKS9CdMJVYUo8IZGe9ILw0EBB1arjnaVu2iXDnH3jN2yehHXeLBytE8/9I58zlt25C+Xl9ywXTHDZtCg=="
+  "version": "1.75.0",
+  "fecha": "2027-01-01",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/servipnp-v1.75.0/ServiPnP_Setup_v1.75.0.exe",
+  "sha256": "f8ae02f9a5640753a7d75261afb9ea882d82f23692ff06fb728a3af1c76f76ac",
+  "tamano": 34380046,
+  "notas": "Los artículos se buscan desde la primera tecla, la etiqueta con precio y las imágenes para WhatsApp de un Responsable Inscripto llevan el precio sin impuestos, y desde las 21 ya no se propone la fecha del día siguiente",
+  "firma": "GrZwJzk9lpFQHNhSyfAZMQF6SOC91TbfpFLjQN671kWK6/EnUC2V6TGVX4pdGxE/LvrmOrtR+7iP+YT3SP48BQ=="
 }
