@@ -1,10 +1,10 @@
 {
   "canal": "rotisoft",
-  "version": "3.61.0",
-  "fecha": "2026-12-31",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.61.0/RotiSoft_Setup_v3.61.0.exe",
-  "sha256": "da57eaee83e641850af256376f5c6973cee592f2686587e77e6947dd47329b20",
-  "tamano": 70814732,
-  "notas": "La ficha del cliente y el estado de cuenta en PDF muestran cuánto debe de cada mes",
-  "firma": "4Myfg6/k73WAmeyVQEL9zzLD5m4V3D8+ePE9DwQrbkbRM3hojkTV/JXFRQUcHeIFA7euzGJap+k3OL+bbBZJBg=="
+  "version": "3.62.0",
+  "fecha": "2027-01-01",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.62.0/RotiSoft_Setup_v3.62.0.exe",
+  "sha256": "e1222eae55810028b65f1ada20dadb8153d05d2d6d196ff0d711d33b476c3b5a",
+  "tamano": 70844734,
+  "notas": "Los artículos se buscan desde la primera tecla, las etiquetas y el Catálogo de un Responsable Inscripto llevan el precio sin impuestos, desde las 21 ya no se propone la fecha del día siguiente, y después de la medianoche «Hoy» es la noche en curso",
+  "firma": "ijFUQ4wSHY24ED7NWYlyVNzgqieZzSx8w+UDtFGDD7I3Z95s3wuekW/EF6/uRKY3b63069BfGULjZQcq2QcJDg=="
 }
