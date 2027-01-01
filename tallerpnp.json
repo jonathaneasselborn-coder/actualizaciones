@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.18.1",
-  "fecha": "2026-12-31",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.18.1/TallerPnP_Setup_v1.18.1.exe",
-  "sha256": "b04e5ca632cd36411022a6cc07cdcd1f0e29e39a3bcda4e8d67797d9ab473aba",
-  "tamano": 34087830,
-  "notas": "La prueba gratis pasa de 15 a 30 días, también si ya la habías empezado. Si tenés licencia no cambia nada",
-  "firma": "Kna2Nox7AoEw8UNaKPxwLSO1anv9Wnj5dCuNR925oS06iwxviv5k00iihPB6HsHpVVdT5MAWKFBn5yAldHNmAg=="
+  "version": "1.19.0",
+  "fecha": "2027-01-01",
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.19.0/TallerPnP_Setup_v1.19.0.exe",
+  "sha256": "d88541bd280e0ca067cdf8ab36eb1200bf428cb64c04e9e93189709ff7dbb91a",
+  "tamano": 34090582,
+  "notas": "Los artículos se buscan desde la primera tecla, la etiqueta con precio y las imágenes para WhatsApp de un Responsable Inscripto llevan el precio sin impuestos, y desde las 21 ya no se propone la fecha del día siguiente",
+  "firma": "cPahnha5ThksLCFqR9JWQ6cJfZRJiGZGu2vOZtM3O0CKBAHYY17RkJzGb7DI/oVmqLteYSPUYLuL946hgFqACw=="
 }
