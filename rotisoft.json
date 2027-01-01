@@ -1,10 +1,10 @@
 {
   "canal": "rotisoft",
-  "version": "3.62.1",
+  "version": "3.62.2",
   "fecha": "2027-01-01",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.62.1/RotiSoft_Setup_v3.62.1.exe",
-  "sha256": "e4ab0438112e8befbce5ea8bf52958a9588bb52b84af425acbe3b14e4961191a",
-  "tamano": 70845685,
-  "notas": "El código QR de las facturas y las notas se lee con el teléfono: salía deformado",
-  "firma": "HMKQHsuXfGVwZL7w9lX0zSY9HraBaSS3LOZewT0/4QsrAGxCvhKtPueR4DBBWtUEZopkUNcAbhpeINqJ/VytBw=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/rotisoft-v3.62.2/RotiSoft_Setup_v3.62.2.exe",
+  "sha256": "a6d0a39bcabe802ab362bd676c7131413b8234b17b06f9d92d72c0565ae957a6",
+  "tamano": 70848528,
+  "notas": "En Reservas y en Sectores vuelven a verse los cartelitos de colores: se veía un código",
+  "firma": "CWK0BDkG7jeK99Jske+yZmrSJSelz4rXKH3kQilmec/8/4AE52IyzFiXBfto6Uzn3/nzlyt8orGVIwa1aZOWBQ=="
 }
