@@ -1,10 +1,10 @@
 {
   "canal": "softpnp-mirta",
-  "version": "3.50.0",
+  "version": "3.50.1",
   "fecha": "2027-01-01",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.50.0/SoftPnP_Setup_v3.50.0.exe",
-  "sha256": "8576860356d8bb4704d5cdcd0a431578e0559e6a11d3301f58eea047b6f03b80",
-  "tamano": 67634241,
-  "notas": "Los artículos se buscan desde la primera tecla, las etiquetas y el Catálogo de un Responsable Inscripto llevan el precio sin impuestos, y desde las 21 ya no se propone la fecha del día siguiente",
-  "firma": "hNMTajYBRyP+BU1tUb+Ow/1CmOqeCTO8lzEZHO1t6tDM/GTszYr7SXoVAjhpMTxXB70t4tJbIxi/qZM3RJjJAw=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/softpnp-mirta-v3.50.1/SoftPnP_Setup_v3.50.1.exe",
+  "sha256": "b463e3ddca44c60d683a4658e9ea2e0c27a27ce2bd0643dd423ccab2398ebbf7",
+  "tamano": 67631923,
+  "notas": "El código QR de las facturas y las notas se lee con el teléfono: salía deformado",
+  "firma": "pkg7doiEEwQ3Uwz/yePEOVSNhj7FB7dcWEGDy032TxOtooTNS/KNu7OmKxdTlJuzI6CREtsmQGFMbmdQSEqJDg=="
 }
