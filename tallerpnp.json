@@ -1,10 +1,10 @@
 {
   "canal": "tallerpnp",
-  "version": "1.19.0",
+  "version": "1.19.1",
   "fecha": "2027-01-01",
-  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.19.0/TallerPnP_Setup_v1.19.0.exe",
-  "sha256": "d88541bd280e0ca067cdf8ab36eb1200bf428cb64c04e9e93189709ff7dbb91a",
-  "tamano": 34090582,
-  "notas": "Los artículos se buscan desde la primera tecla, la etiqueta con precio y las imágenes para WhatsApp de un Responsable Inscripto llevan el precio sin impuestos, y desde las 21 ya no se propone la fecha del día siguiente",
-  "firma": "cPahnha5ThksLCFqR9JWQ6cJfZRJiGZGu2vOZtM3O0CKBAHYY17RkJzGb7DI/oVmqLteYSPUYLuL946hgFqACw=="
+  "url": "https://github.com/jonathaneasselborn-coder/actualizaciones/releases/download/tallerpnp-v1.19.1/TallerPnP_Setup_v1.19.1.exe",
+  "sha256": "e5ad9370e4d20fa86ccf3cc0fb47b9d5699b148f0bd1a1572d132af393b884d3",
+  "tamano": 34093100,
+  "notas": "El código QR de las facturas y las notas se lee con el teléfono: salía deformado",
+  "firma": "xL/OeiPfblN8A10FqgEVjvDk8yJzHb+MrSLbZJ6WxlniCQmuGcPU1B12SFlBTJ+g4O+NILMcqt4ovjdONCVbDQ=="
 }
